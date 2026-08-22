@@ -4,18 +4,18 @@ window.portfolioProjects = [
         title: 'Sidedikk',
         period: '2026',
         sortKey: 20260821,
-        category: 'Education / School System',
-        categories: ['laravel', 'education', 'systems'],
+        category: 'Health-Tech / PWA Screening',
+        categories: ['laravel', 'health', 'systems'],
         featured: true,
         role: 'Fullstack Developer',
         status: 'Live',
         repoVisibility: 'Public',
         liveUrl: 'https://sidedikk.my.id',
-        repoUrl: 'https://github.com/hafidzmulia-its/sidedikk',
+        repoUrl: 'https://github.com/hafidzmulia-its/sidedikk-pwa',
         coverImage: '',
         coverLabel: 'Sidedikk',
-        tags: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS'],
-        summary: 'School information system with admin workflows, data management, and operational dashboards.'
+        tags: ['Laravel 13', 'PHP 8.3', 'MySQL', 'Tailwind CSS 4', 'Alpine.js', 'PWA', 'Chart.js'],
+        summary: 'Early pregnancy-complication screening PWA that guides users through curated questionnaires, instant risk classification, and educational follow-ups in a mobile-first, installable experience.'
     },
     {
         slug: 'portal-tpq',
@@ -764,30 +764,33 @@ const projectDetailMap = {
             { title: 'Admin or Progress View', description: 'Supplementary interface showing platform management or user progression.' }
         ]
     },
-    sidedikk: {
-        categories: ['featured', 'laravel', 'education', 'systems'],
-        domain: 'Education / School Information System',
+        sidedikk: {
+        categories: ['featured', 'laravel', 'health', 'systems'],
+        domain: 'Health-Tech / PWA Screening Platform',
         mediaFolder: 'sidedikk',
+        liveUrl: 'https://sidedikk.my.id',
         overview: [
-            'Sidedikk is a school information system built for day-to-day administrative operations.',
-            'The platform focuses on structured data workflows and dashboard visibility for internal users.'
+            'SIDEDIKK is a mobile-first screening platform that helps early pregnancy users complete guided questionnaires and understand their results through clear risk classifications.',
+            'The product focuses on accessible health education, structured screening flow, and reliable content delivery rather than clinical diagnosis.'
         ],
         highlights: [
-            'Built admin workflows for school operational data.',
-            'Implemented Laravel-based CRUD and role-aware dashboards.',
-            'Latest portfolio update as of August 2026.'
+            'Built a guided screening workflow with mobile-first usability and clear result presentation.',
+            'Structured content and risk information for understandable health education and follow-up.',
+            'Delivered as a production-ready PWA with curated admin workflows and maintainable content management.'
         ],
         stack: {
-            Frontend: 'Blade, Tailwind CSS',
-            Backend: 'Laravel 12, PHP 8.2',
-            Data: 'MySQL',
-            Auth: 'Laravel Breeze / session',
-            Extras: 'Admin workflows, operational dashboards'
+            Frontend: 'Blade, Tailwind CSS 4.3, Alpine.js 3.15, Vite 8, Chart.js 4.5',
+            Backend: 'Laravel 13.8, PHP 8.3, Laravel Breeze 2.4',
+            Data: 'MySQL 8 / MariaDB, Eloquent, database cache/session/queue (no Redis)',
+            Auth: 'Role middleware (user/admin), Policies + scoped queries, rate limiting, CSRF, security headers, SESSION_ENCRYPT',
+            Extras: 'PWA (manifest.webmanifest + sw.js + offline.html + brand icons), deployment/scripts/deploy-cpanel.sh (public/build committed for cPanel), Laravel Pint, PHPUnit 12'
         },
         scenes: [
-            { title: 'Dashboard', description: 'Main school dashboard and operational overview.' },
-            { title: 'Data Workflow', description: 'Core admin or data-management interface inside the system.' },
-            { title: 'Detail View', description: 'Supporting screen showing detailed records or management flow.' }
+            { title: 'Landing & PWA Install', description: 'Public landing at sidedikk.my.id and installable app at app.sidedikk.my.id with brand icons and offline.html.' },
+            { title: 'HPHT Registration & Dashboard', description: 'Register with HPHT date, privacy & medical disclaimer → dashboard shows gestational age and screening CTA.' },
+            { title: '20-Question Screening Flow', description: 'Progress 3/20, Ya/Tidak, back/forward, review, and idempotent submit with server-side scoring.' },
+            { title: 'Result with 4 Advice Cards', description: 'Score 8/20 + risk badge (KRR/KRS/KRT/KRST) and recommendation cards for ANC place, delivery place, birth attendant.' },
+            { title: 'Admin Dashboard & Charts', description: 'Cards + Chart.js risk distribution & trend, versioned questionnaire/risk-rule publish, education management, CSV export.' }
         ]
     },
     'portal-tpq': {
@@ -1026,6 +1029,7 @@ const projectDetailMap = {
     'e-kos': {
         categories: ['nextjs', 'gis', 'systems'],
         domain: 'GIS / Spatial Search / Property',
+        mediaFolder: 'e-kos',
         overview: [
             'e-kos is a spatial search platform for discovering boarding houses near ITS through map-based browsing and filter-driven search.',
             'The project combines GIS concepts, listing workflows, authentication, and full-stack TypeScript implementation.'
@@ -1137,6 +1141,7 @@ const projectDetailMap = {
     },
     'vue-tasty-recipes': {
         categories: ['frontend'],
+        mediaFolder: 'vue-tasty',
         domain: 'Frontend Showcase / Recipe UI'
     },
     'greeting-site': {
@@ -1145,6 +1150,7 @@ const projectDetailMap = {
     },
     abilacomp: {
         categories: ['frontend'],
+        mediaFolder: 'abila',
         domain: 'Branding / Company Profile'
     },
     daftarsiswa: {
@@ -1153,6 +1159,7 @@ const projectDetailMap = {
     },
     artikel: {
         categories: ['frontend'],
+        mediaFolder: 'artikel',
         domain: 'Static Frontend / News Presentation'
     },
     artikels: {
@@ -1161,10 +1168,12 @@ const projectDetailMap = {
     },
     coffeeshop: {
         categories: ['frontend'],
+        mediaFolder: 'coffeeshop',
         domain: 'Landing Page / Static Frontend'
     },
     'cross-the-road': {
         categories: ['experiments'],
+        mediaFolder: 'crosstheroad',
         domain: 'Game Development / Java Practice'
     },
     'merge-binary-linear': {

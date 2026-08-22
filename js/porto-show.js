@@ -57,27 +57,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
             <div class="detail-layout-v2">
                 <div class="detail-main-v2">
-                    <section class="card-v2">
-                        <div class="card-v2-head">
-                            <span class="kicker">Narrative</span>
-                            <h2 class="font-montserrat">Project overview</h2>
-                        </div>
-                        <div class="prose-v2">
-                            ${overview.map(p=>`<p>${esc(p)}</p>`).join('')}
-                        </div>
-                    </section>
-
-                    <section class="card-v2">
-                        <div class="card-v2-head">
-                            <span class="kicker">Delivery notes</span>
-                            <h2 class="font-montserrat">What stands out</h2>
-                            <p class="muted">${highlights.length} focus points</p>
-                        </div>
-                        <ol class="highlights-v2">
-                            ${highlights.map((h,i)=>`<li><span class="num">${String(i+1).padStart(2,'0')}</span><span>${esc(h)}</span></li>`).join('')}
-                        </ol>
-                    </section>
-
                     <section class="card-v2 card-gallery-v2">
                         <div class="card-v2-head">
                             <span class="kicker">Visual walkthrough</span>
@@ -101,12 +80,35 @@ document.addEventListener('DOMContentLoaded', function () {
                             </div>
                         </div>
                     </section>
+
+                    <section class="card-v2">
+                        <div class="card-v2-head">
+                            <span class="kicker">Narrative</span>
+                            <h2 class="font-montserrat">Project overview</h2>
+                        </div>
+                        <div class="prose-v2">
+                            ${overview.map(p=>`<p>${esc(p)}</p>`).join('')}
+                        </div>
+                    </section>
+
+                    <section class="card-v2">
+                        <div class="card-v2-head">
+                            <span class="kicker">Delivery notes</span>
+                            <h2 class="font-montserrat">What stands out</h2>
+                            <p class="muted">${highlights.length} focus points</p>
+                        </div>
+                        <ol class="highlights-v2">
+                            ${highlights.map((h,i)=>`<li><span class="num">${String(i+1).padStart(2,'0')}</span><span>${esc(h)}</span></li>`).join('')}
+                        </ol>
+                    </section>
                 </div>
 
                 <aside class="detail-side-v2">
                     <section class="card-v2">
-                        <span class="kicker">Essentials</span>
-                        <h3 class="font-montserrat" style="margin:.3rem 0 1rem;">Metadata</h3>
+                        <div class="card-v2-head">
+                            <span class="kicker">Essentials</span>
+                            <h2 class="font-montserrat">Metadata</h2>
+                        </div>
                         <dl class="meta-v2">
                             <div><dt>Role</dt><dd>${esc(project.role)}</dd></div>
                             <div><dt>Period</dt><dd>${esc(project.period)}</dd></div>
@@ -117,8 +119,10 @@ document.addEventListener('DOMContentLoaded', function () {
                     </section>
 
                     <section class="card-v2">
-                        <span class="kicker">Build system</span>
-                        <h3 class="font-montserrat" style="margin:.3rem 0 1rem;">Tech stack</h3>
+                        <div class="card-v2-head">
+                            <span class="kicker">Build system</span>
+                            <h2 class="font-montserrat">Tech stack</h2>
+                        </div>
                         <dl class="meta-v2">
                             ${Object.entries(stack).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}
                         </dl>

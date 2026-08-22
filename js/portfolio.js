@@ -35,6 +35,7 @@ document.addEventListener('DOMContentLoaded', function(){
   search.value=q;
   sortSel.value=['newest','oldest','az','za'].includes(sort)?sort:'newest';
 
+  const isMobileShowcase=(p)=>{const c=(p.category||'').toLowerCase();const tg=(p.tags||[]).join(' ').toLowerCase();return p.slug==='smartbalita-app'||c.includes('mobile')||tg.includes('react native')||tg.includes('expo');};
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
 
   function filtered(){
@@ -53,12 +54,13 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   function card(p){
-    const img=p.coverImage?`<img src="${p.coverImage}" alt="${esc(p.title)}" class="project-image">`:`<div class="project-image project-image-placeholder"><span>${esc(p.coverLabel||p.title)}</span></div>`;
+    const mobile=isMobileShowcase(p);
+    const img=p.coverImage?`<img src="${p.coverImage}" alt="${esc(p.title)}" class="${mobile?'project-image project-image-mobile':'project-image'}">`:`<div class="project-image project-image-placeholder"><span>${esc(p.coverLabel||p.title)}</span></div>`;
     const pills=[p.period,p.role,p.status,`${p.repoVisibility} Repo`].filter(Boolean).map(v=>`<span class="project-meta-pill">${esc(v)}</span>`).join('');
     const detail=`<a href="porto-show.html?project=${p.slug}" class="project-link project-link-show">Show</a>`;
     const primary=p.liveUrl?`<a href="${p.liveUrl}" target="_blank" rel="noopener noreferrer" class="project-link project-link-primary">Live Site</a>`:p.repoUrl?`<a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="project-link project-link-primary">GitHub</a>`:`<span class="project-link project-link-disabled">Private Repo</span>`;
     const secondary=p.liveUrl&&p.repoUrl?`<a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">GitHub</a>`:'';
-    return `<article class="project-card project-card-catalog"><div class="project-image-container">${img}<div class="project-overlay"></div><span class="project-status-badge">${esc(p.status)}</span></div><div class="project-content"><p class="project-kicker">${esc(p.category)}</p><h3 class="project-title font-montserrat">${esc(p.title)}</h3><p class="project-roleline">${esc(p.role)}</p><div class="project-meta">${pills}</div><p class="project-description">${esc(p.summary)}</p><div class="project-tags">${(p.tags||[]).map(t=>`<span class="project-tag">${esc(t)}</span>`).join('')}</div><div class="project-links">${detail}${primary}${secondary}</div></div></article>`;
+    return `<article class="project-card project-card-catalog${mobile?' is-mobile-showcase':''}"><div class="project-image-container ${mobile?'is-mobile-container':''}">${img}<div class="project-overlay"></div><span class="project-status-badge">${esc(p.status)}</span></div><div class="project-content"><p class="project-kicker">${esc(p.category)}</p><h3 class="project-title font-montserrat">${esc(p.title)}</h3><p class="project-roleline">${esc(p.role)}</p><div class="project-meta">${pills}</div><p class="project-description">${esc(p.summary)}</p><div class="project-tags">${(p.tags||[]).map(t=>`<span class="project-tag">${esc(t)}</span>`).join('')}</div><div class="project-links">${detail}${primary}${secondary}</div></div></article>`;
   }
 
   function syncUrl(){
@@ -84,6 +86,24 @@ document.addEventListener('DOMContentLoaded', function(){
     count.textContent=list.length+' project'+(list.length!==1?'s':'')+' • '+projects.length+' total';
     syncUrl();
   }
+
+
+  function setupFilterArrows(){
+    if(document.querySelector('.filter-wrap')) return;
+    const fb=document.getElementById('portfolio-filter-bar')||document.getElementById('project-filter-bar');
+    if(!fb) return;
+    const wrap=document.createElement('div'); wrap.className='filter-wrap';
+    fb.parentNode.insertBefore(wrap, fb);
+    wrap.appendChild(fb);
+    const left=document.createElement('button'); left.className='filter-arrow left'; left.type='button'; left.innerHTML='‹'; left.setAttribute('aria-label','Scroll left');
+    const right=document.createElement('button'); right.className='filter-arrow right'; right.type='button'; right.innerHTML='›'; right.setAttribute('aria-label','Scroll right');
+    wrap.prepend(left); wrap.append(right);
+    left.addEventListener('click',()=> fb.scrollBy({left:-220,behavior:'smooth'}));
+    right.addEventListener('click',()=> fb.scrollBy({left:220,behavior:'smooth'}));
+    const upd=()=>{ left.disabled=fb.scrollLeft<=2; right.disabled=fb.scrollLeft+fb.clientWidth>=fb.scrollWidth-2; };
+    fb.addEventListener('scroll', upd); window.addEventListener('resize', upd); upd();
+  }
+  setupFilterArrows();
 
   bar.addEventListener('click',e=>{
     const b=e.target.closest('[data-filter]');

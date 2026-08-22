@@ -525,9 +525,15 @@ function renderFeaturedProjects() {
         }).join('');
     };
 
+    const isMobileShowcase = (project) => {
+            const cat = (project.category||'').toLowerCase();
+            const tags = (project.tags||[]).join(' ').toLowerCase();
+            return project.slug==='smartbalita-app' || cat.includes('mobile') || tags.includes('react native') || tags.includes('expo');
+        };
     const createProjectCard = (project) => {
+        const mobile = isMobileShowcase(project);
         const imageMarkup = project.coverImage
-            ? `<img src="${project.coverImage}" alt="${escapeProjectText(project.title)}" class="project-image">`
+            ? `<img src="${project.coverImage}" alt="${escapeProjectText(project.title)}" class="${mobile?'project-image project-image-mobile':'project-image'}">`
             : `<div class="project-image project-image-placeholder"><span>${escapeProjectText(project.coverLabel || project.title)}</span></div>`;
 
         const pills = [
@@ -550,7 +556,7 @@ function renderFeaturedProjects() {
             : '';
 
         return `
-            <article class="project-card project-card-catalog">
+            <article class="project-card project-card-catalog${mobile?' is-mobile-showcase':''}">
                 <div class="project-image-container">
                     ${imageMarkup}
                     <div class="project-overlay"></div>
@@ -580,6 +586,24 @@ function renderFeaturedProjects() {
         grid.innerHTML = visibleProjects.map(createProjectCard).join('');
         count.textContent = `${visibleProjects.length} project${visibleProjects.length !== 1 ? 's' : ''}`;
     };
+
+
+    function setupFilterArrows(){
+      if(document.querySelector('.filter-wrap')) return;
+      const fb=document.getElementById('project-filter-bar');
+      if(!fb) return;
+      const wrap=document.createElement('div'); wrap.className='filter-wrap';
+      fb.parentNode.insertBefore(wrap, fb);
+      wrap.appendChild(fb);
+      const left=document.createElement('button'); left.className='filter-arrow left'; left.type='button'; left.innerHTML='‹'; left.setAttribute('aria-label','Scroll left');
+      const right=document.createElement('button'); right.className='filter-arrow right'; right.type='button'; right.innerHTML='›'; right.setAttribute('aria-label','Scroll right');
+      wrap.prepend(left); wrap.append(right);
+      left.addEventListener('click',()=> fb.scrollBy({left:-220,behavior:'smooth'}));
+      right.addEventListener('click',()=> fb.scrollBy({left:220,behavior:'smooth'}));
+      const upd=()=>{ left.disabled=fb.scrollLeft<=2; right.disabled=fb.scrollLeft+fb.clientWidth>=fb.scrollWidth-2; };
+      fb.addEventListener('scroll', upd); window.addEventListener('resize', upd); upd();
+    }
+    setupFilterArrows();
 
     filterBar.addEventListener('click', (event) => {
         const button = event.target.closest('[data-project-filter]');
