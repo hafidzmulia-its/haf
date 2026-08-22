@@ -5,303 +5,166 @@ document.addEventListener('DOMContentLoaded', function () {
     const slug = params.get('project');
     const project = projects.find((item) => item.slug === slug);
 
-    if (!root) {
-        return;
-    }
+    if (!root) return;
 
     if (!project) {
         root.innerHTML = `
             <div class="container detail-shell">
-                <div class="detail-card detail-empty">
+                <div class="detail-card detail-empty" style="text-align:center;padding:3rem;">
                     <h1 class="font-montserrat">Project not found</h1>
-                    <p>The requested portfolio entry is missing or the URL slug is invalid.</p>
-                    <a href="index.html#projects" class="detail-action detail-action-primary">Back to projects</a>
+                    <p class="detail-summary" style="margin:1rem auto;">The requested portfolio entry is missing or the URL slug is invalid.</p>
+                    <a href="portfolio.html" class="detail-action detail-action-primary">Browse portfolio</a>
                 </div>
             </div>
         `;
         return;
     }
 
-    const category = project.category || 'Portfolio Project';
-    const title = project.title || 'Untitled project';
-    const summary = project.summary || 'A detailed case study will be added here.';
-    const role = project.role || 'Contributor';
-    const period = project.period || 'Undated';
-    const status = project.status || 'Active';
-    const domain = project.domain || category;
-    const repoVisibility = project.repoVisibility || (project.repoUrl ? 'Public' : 'Private');
-    const liveAccessLabel = project.liveUrl ? getHostnameLabel(project.liveUrl) : 'Private / unpublished';
-    const overview = Array.isArray(project.overview) && project.overview.length > 0
-        ? project.overview
-        : [
-            summary,
-            `This project sits in the ${String(category).toLowerCase()} category and is presented here as part of the broader portfolio catalog.`
-        ];
-    const highlights = Array.isArray(project.highlights) && project.highlights.length > 0
-        ? project.highlights
-        : [
-            `Delivered as a ${String(status).toLowerCase()} project.`,
-            `Main stack represented by ${(project.tags || []).slice(0, 4).join(', ')}.`,
-            `Repository visibility: ${repoVisibility}.`
-        ];
-    const stack = project.stack && Object.keys(project.stack).length > 0
-        ? project.stack
-        : {
-            'Primary Stack': (project.tags || []).join(', ') || 'Not specified',
-            Domain: domain,
-            'Repository Type': repoVisibility,
-            'Delivery Status': status
-        };
+    const domain = project.domain || project.category;
+    const overview = Array.isArray(project.overview) && project.overview.length > 0 ? project.overview : [project.summary];
+    const highlights = Array.isArray(project.highlights) && project.highlights.length > 0 ? project.highlights : [`Delivered as a ${project.status.toLowerCase()} project.`, `Stack: ${(project.tags||[]).slice(0,4).join(', ')}`];
+    const stack = project.stack && Object.keys(project.stack).length ? project.stack : {'Primary Stack':(project.tags||[]).join(', ')};
 
-    document.title = `${title} - Hafidz Mulia`;
+    document.title = `${project.title} — Hafidz Mulia`;
 
-    const screenshots = Array.isArray(project.screenshots) && project.screenshots.length > 0
-        ? project.screenshots
-        : [
-            { title: 'Screenshot Placeholder 1', description: `Add a main interface capture for ${title} later.` },
-            { title: 'Screenshot Placeholder 2', description: 'Add an internal workflow, dashboard, or form flow screenshot later.' },
-            { title: 'Screenshot Placeholder 3', description: 'Add a mobile view, analytics view, or another supporting screen later.' }
-        ];
-    const screenshotCountLabel = `${screenshots.length} ${screenshots.length === 1 ? 'screen' : 'screens'}`;
-    const firstCaption = getScreenshotCaption(screenshots[0], 0);
+    const screenshots = Array.isArray(project.screenshots) && project.screenshots.length ? project.screenshots : [
+        {title:`${project.title} — Overview`, description:`Add a main interface capture for ${project.title} later.`},
+        {title:`${project.title} — Workflow`, description:'Add internal workflow screenshot.'},
+        {title:`${project.title} — Detail`, description:'Add supporting screen.'}
+    ];
+
+    const hasLive = !!project.liveUrl;
+    const hasRepo = !!project.repoUrl;
 
     root.innerHTML = `
-        <div class="container detail-shell">
-            <section class="detail-hero detail-card">
-                <div class="detail-hero-main">
-                    <p class="detail-eyebrow">${escapeDetailText(category)}</p>
-                    <h1 class="detail-title font-montserrat">${escapeDetailText(title)}</h1>
-                    <p class="detail-summary">${escapeDetailText(summary)}</p>
-                    <div class="detail-chip-row">
-                        <span class="detail-chip">${escapeDetailText(period)}</span>
-                        <span class="detail-chip">${escapeDetailText(role)}</span>
-                        <span class="detail-chip">${escapeDetailText(domain)}</span>
-                        <span class="detail-chip">${escapeDetailText(status)}</span>
-                    </div>
-                    <div class="detail-action-row">
-                        <a class="detail-action detail-action-primary" href="index.html#projects">Back to Portfolio</a>
-                        ${project.liveUrl ? `<a class="detail-action detail-action-secondary" href="${project.liveUrl}" target="_blank" rel="noopener noreferrer">Open Live Project</a>` : ''}
-                        ${project.repoUrl ? `<a class="detail-action detail-action-secondary" href="${project.repoUrl}" target="_blank" rel="noopener noreferrer">Open Repository</a>` : `<span class="detail-action detail-action-secondary detail-action-muted">Repository: ${escapeDetailText(repoVisibility)}</span>`}
-                    </div>
+        <div class="container detail-shell-v2">
+            <div class="detail-hero-v2">
+                <p class="detail-eyebrow-v2">${esc(project.category)}</p>
+                <h1 class="detail-title-v2 font-montserrat">${esc(project.title)}</h1>
+                <p class="detail-summary-v2">${esc(project.summary)}</p>
+                <div class="detail-pills-v2">
+                    <span class="detail-pill-v2"><span class="dot"></span>${esc(project.period)}</span>
+                    <span class="detail-pill-v2">${esc(project.role)}</span>
+                    <span class="detail-pill-v2 tone">${esc(domain)}</span>
+                    <span class="detail-pill-v2 ${project.status==='Live'?'live':''}">${esc(project.status)}</span>
                 </div>
-
-                <div class="detail-hero-side">
-                    <p class="detail-side-label">Project snapshot</p>
-                    <div class="detail-stat-grid">
-                        ${buildStatItem('Role', role)}
-                        ${buildStatItem('Timeline', period)}
-                        ${buildStatItem('Repository', repoVisibility)}
-                        ${buildStatItem('Live access', liveAccessLabel)}
-                    </div>
+                <div class="detail-actions-v2">
+                    <a href="portfolio.html" class="btn-v2 btn-ghost-v2">&larr; Back to portfolio</a>
+                    ${hasLive ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-v2 btn-primary-v2">Open live site &nearr;</a>` : ''}
+                    ${hasRepo ? `<a href="${project.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn-v2 btn-secondary-v2">View repository</a>` : `<span class="btn-v2 btn-disabled-v2">${esc(project.repoVisibility)} repo</span>`}
                 </div>
-            </section>
+            </div>
 
-            <div class="detail-grid">
-                <div class="detail-body">
-                    <section class="detail-card">
-                        <div class="detail-section-heading">
-                            <p class="detail-section-kicker">Narrative</p>
+            <div class="detail-layout-v2">
+                <div class="detail-main-v2">
+                    <section class="card-v2">
+                        <div class="card-v2-head">
+                            <span class="kicker">Narrative</span>
                             <h2 class="font-montserrat">Project overview</h2>
                         </div>
-                        <div class="detail-text-block">
-                            ${overview.map((paragraph) => `<p>${escapeDetailText(paragraph)}</p>`).join('')}
+                        <div class="prose-v2">
+                            ${overview.map(p=>`<p>${esc(p)}</p>`).join('')}
                         </div>
                     </section>
 
-                    <section class="detail-card">
-                        <div class="detail-section-heading detail-section-heading-inline">
-                            <div>
-                                <p class="detail-section-kicker">Delivery notes</p>
-                                <h2 class="font-montserrat">What stands out</h2>
-                            </div>
-                            <span class="detail-section-count">${escapeDetailText(`${highlights.length} focus points`)}</span>
+                    <section class="card-v2">
+                        <div class="card-v2-head">
+                            <span class="kicker">Delivery notes</span>
+                            <h2 class="font-montserrat">What stands out</h2>
+                            <p class="muted">${highlights.length} focus points</p>
                         </div>
-                        <div class="detail-highlights-grid">
-                            ${highlights.map((item, index) => `
-                                <article class="detail-note-item">
-                                    <span class="detail-note-index">0${index + 1}</span>
-                                    <p>${escapeDetailText(item)}</p>
-                                </article>
-                            `).join('')}
-                        </div>
+                        <ol class="highlights-v2">
+                            ${highlights.map((h,i)=>`<li><span class="num">${String(i+1).padStart(2,'0')}</span><span>${esc(h)}</span></li>`).join('')}
+                        </ol>
                     </section>
 
-                    <section class="detail-card">
-                        <div class="detail-section-heading detail-section-heading-inline">
-                            <div>
-                                <p class="detail-section-kicker">Visual walkthrough</p>
-                                <h2 class="font-montserrat">Screens and product surfaces</h2>
-                            </div>
-                            <span class="detail-section-count">${escapeDetailText(screenshotCountLabel)}</span>
+                    <section class="card-v2 card-gallery-v2">
+                        <div class="card-v2-head">
+                            <span class="kicker">Visual walkthrough</span>
+                            <h2 class="font-montserrat">Screens and product surfaces</h2>
+                            <p class="muted">${screenshots.length} screens • images scale to their own ratio</p>
                         </div>
-                        <div class="carousel-shell">
-                            <div class="carousel-stage">
-                                <div class="carousel-track">
-                                    ${screenshots.map((item, index) => {
-                                        const caption = getScreenshotCaption(item, index);
-                                        return item.image
-                                            ? `<div class="carousel-slide${index === 0 ? ' is-active' : ''}" data-caption-title="${escapeDetailText(caption.title)}" data-caption-description="${escapeDetailText(caption.description)}"><img class="carousel-media" src="${item.image}" alt="${escapeDetailText(caption.title)}"></div>`
-                                            : `<div class="carousel-slide${index === 0 ? ' is-active' : ''}" data-caption-title="${escapeDetailText(caption.title)}" data-caption-description="${escapeDetailText(caption.description)}"><div class="carousel-placeholder"><div><strong>${escapeDetailText(caption.title)}</strong><p>${escapeDetailText(caption.description)}</p></div></div></div>`;
-                                    }).join('')}
+                        <div class="gallery-v2">
+                            <div class="gallery-stage-v2">
+                                <div class="gallery-track-v2">
+                                    ${screenshots.map(s=> s.image ? `<div class="gallery-slide-v2"><img class="gallery-img-v2" src="${s.image}" alt="${esc(s.title)}" loading="lazy"><div class="gallery-caption-v2"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span></div></div>` : `<div class="gallery-slide-v2"><div class="gallery-placeholder-v2"><strong>${esc(s.title)}</strong><p>${esc(s.description)}</p><em>Put files in <code>img/${esc(project.mediaFolder||project.slug)}/1-${screenshots.length}.png</code></em></div></div>`).join('')}
                                 </div>
+                                <button class="gallery-nav-v2 prev" type="button" data-g-prev aria-label="Previous">&larr;</button>
+                                <button class="gallery-nav-v2 next" type="button" data-g-next aria-label="Next">&rarr;</button>
                             </div>
-                            <div class="carousel-caption-panel">
-                                <p class="carousel-caption-kicker">Current screen</p>
-                                <h3 class="carousel-caption-title font-montserrat">${escapeDetailText(firstCaption.title)}</h3>
-                                <p class="carousel-caption-description">${escapeDetailText(firstCaption.description)}</p>
-                            </div>
-                            <div class="carousel-controls">
-                                <div class="carousel-buttons">
-                                    <button class="carousel-btn" type="button" data-carousel-prev>&larr;</button>
-                                    <button class="carousel-btn" type="button" data-carousel-next>&rarr;</button>
+                            <div class="gallery-bar-v2">
+                                <span class="gallery-count-v2" data-g-count>1 / ${screenshots.length}</span>
+                                <div class="gallery-dots-v2">
+                                    ${screenshots.map((_,i)=>`<button class="g-dot ${i===0?'on':''}" data-g-dot="${i}" aria-label="Go to ${i+1}"></button>`).join('')}
                                 </div>
-                                <div class="carousel-dots">
-                                    ${screenshots.map((_, index) => `<button class="carousel-dot ${index === 0 ? 'active' : ''}" type="button" data-carousel-dot="${index}" aria-label="Go to slide ${index + 1}"></button>`).join('')}
-                                </div>
+                                <span class="gallery-hint-v2" data-g-title>${esc(screenshots[0].title)}</span>
                             </div>
                         </div>
                     </section>
                 </div>
 
-                <aside class="detail-aside">
-                    <section class="detail-card">
-                        <div class="detail-section-heading">
-                            <p class="detail-section-kicker">Essentials</p>
-                            <h3 class="font-montserrat">Metadata</h3>
-                        </div>
-                        <div class="detail-meta-grid">
-                            <div class="detail-meta-item">
-                                <span class="detail-meta-label">Role</span>
-                                <strong>${escapeDetailText(role)}</strong>
-                            </div>
-                            <div class="detail-meta-item">
-                                <span class="detail-meta-label">Period</span>
-                                <strong>${escapeDetailText(period)}</strong>
-                            </div>
-                            <div class="detail-meta-item">
-                                <span class="detail-meta-label">Domain</span>
-                                <strong>${escapeDetailText(domain)}</strong>
-                            </div>
-                            <div class="detail-meta-item">
-                                <span class="detail-meta-label">Repository</span>
-                                <strong>${escapeDetailText(repoVisibility)}</strong>
-                            </div>
-                            <div class="detail-meta-item">
-                                <span class="detail-meta-label">Live Access</span>
-                                <strong>${escapeDetailText(liveAccessLabel)}</strong>
-                            </div>
-                        </div>
+                <aside class="detail-side-v2">
+                    <section class="card-v2">
+                        <span class="kicker">Essentials</span>
+                        <h3 class="font-montserrat" style="margin:.3rem 0 1rem;">Metadata</h3>
+                        <dl class="meta-v2">
+                            <div><dt>Role</dt><dd>${esc(project.role)}</dd></div>
+                            <div><dt>Period</dt><dd>${esc(project.period)}</dd></div>
+                            <div><dt>Domain</dt><dd>${esc(domain)}</dd></div>
+                            <div><dt>Repository</dt><dd>${hasRepo?'<a href="'+project.repoUrl+'" target="_blank" rel="noopener">'+esc(project.repoVisibility)+'</a>':esc(project.repoVisibility)}</dd></div>
+                            <div><dt>Live access</dt><dd>${hasLive?'<a href="'+project.liveUrl+'" target="_blank" rel="noopener">'+esc(project.liveUrl.replace(/^https?:\/\//,''))+'</a>':'Private / unpublished'}</dd></div>
+                        </dl>
                     </section>
 
-                    <section class="detail-card">
-                        <div class="detail-section-heading">
-                            <p class="detail-section-kicker">Build system</p>
-                            <h3 class="font-montserrat">Tech stack</h3>
-                        </div>
-                        <div class="detail-tech-grid">
-                            ${Object.entries(stack).map(([label, value]) => `
-                                <div class="detail-tech-item">
-                                    <span class="detail-meta-label">${escapeDetailText(label)}</span>
-                                    <strong>${escapeDetailText(value)}</strong>
-                                </div>
-                            `).join('')}
-                        </div>
-                        <div class="detail-stack-tags">
-                            ${(project.tags || []).map((tag) => `<span class="project-tag">${escapeDetailText(tag)}</span>`).join('')}
-                        </div>
+                    <section class="card-v2">
+                        <span class="kicker">Build system</span>
+                        <h3 class="font-montserrat" style="margin:.3rem 0 1rem;">Tech stack</h3>
+                        <dl class="meta-v2">
+                            ${Object.entries(stack).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}
+                        </dl>
+                        <div class="tags-v2" style="margin-top:1rem;">${(project.tags||[]).map(t=>`<span class="tag-v2">${esc(t)}</span>`).join('')}</div>
+                    </section>
+
+                    <section class="card-v2 card-cta-v2">
+                        <h3 class="font-montserrat" style="font-size:1rem;">Need the full catalog?</h3>
+                        <p class="muted" style="font-size:.9rem;margin:.4rem 0 1rem;">Browse all projects with search and filters.</p>
+                        <a href="portfolio.html" class="btn-v2 btn-primary-v2" style="width:100%;justify-content:center;">Open portfolio</a>
                     </section>
                 </aside>
             </div>
         </div>
     `;
 
-    initializeCarousel(root);
+    initGallery(root);
 });
 
-function initializeCarousel(root) {
-    const track = root.querySelector('.carousel-track');
-    const slides = Array.from(root.querySelectorAll('.carousel-slide'));
-    const dots = Array.from(root.querySelectorAll('[data-carousel-dot]'));
-    const prevButton = root.querySelector('[data-carousel-prev]');
-    const nextButton = root.querySelector('[data-carousel-next]');
-    const captionTitle = root.querySelector('.carousel-caption-title');
-    const captionDescription = root.querySelector('.carousel-caption-description');
-    const shell = root.querySelector('.carousel-shell');
-
-    if (!track || dots.length === 0) {
-        return;
+function initGallery(root){
+    const track=root.querySelector('.gallery-track-v2');
+    const dots=[...root.querySelectorAll('[data-g-dot]')];
+    const prev=root.querySelector('[data-g-prev]');
+    const next=root.querySelector('[data-g-next]');
+    const count=root.querySelector('[data-g-count]');
+    const titleEl=root.querySelector('[data-g-title]');
+    if(!track||!dots.length) return;
+    let idx=0;
+    const slides=[...root.querySelectorAll('.gallery-slide-v2')];
+    const titles=slides.map(s=> s.querySelector('strong')?.textContent || '');
+    function go(i){
+        idx=(i+dots.length)%dots.length;
+        track.style.transform=`translateX(-${idx*100}%)`;
+        dots.forEach((d,j)=>d.classList.toggle('on',j===idx));
+        if(count) count.textContent=`${idx+1} / ${dots.length}`;
+        if(titleEl) titleEl.textContent=titles[idx]||'';
     }
-
-    if (dots.length === 1 && shell) {
-        shell.classList.add('is-single');
-    }
-
-    let currentIndex = 0;
-
-    const updateCarousel = () => {
-        track.style.transform = `translateX(-${currentIndex * 100}%)`;
-        dots.forEach((dot, index) => dot.classList.toggle('active', index === currentIndex));
-        slides.forEach((slide, index) => slide.classList.toggle('is-active', index === currentIndex));
-
-        const activeSlide = slides[currentIndex];
-        if (captionTitle && activeSlide?.dataset.captionTitle) {
-            captionTitle.textContent = activeSlide.dataset.captionTitle;
-        }
-
-        if (captionDescription && activeSlide?.dataset.captionDescription) {
-            captionDescription.textContent = activeSlide.dataset.captionDescription;
-        }
-    };
-
-    prevButton?.addEventListener('click', () => {
-        currentIndex = currentIndex === 0 ? dots.length - 1 : currentIndex - 1;
-        updateCarousel();
+    prev?.addEventListener('click',()=>go(idx-1));
+    next?.addEventListener('click',()=>go(idx+1));
+    dots.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+    let sx=0;
+    track.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+    track.addEventListener('touchend',e=>{
+        const dx=e.changedTouches[0].clientX - sx;
+        if(Math.abs(dx)>40) go(idx + (dx<0?1:-1));
     });
-
-    nextButton?.addEventListener('click', () => {
-        currentIndex = currentIndex === dots.length - 1 ? 0 : currentIndex + 1;
-        updateCarousel();
-    });
-
-    dots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-            currentIndex = index;
-            updateCarousel();
-        });
-    });
-
-    updateCarousel();
 }
 
-function escapeDetailText(value) {
-    return String(value)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-}
-
-function buildStatItem(label, value) {
-    return `
-        <article class="detail-stat-item">
-            <span class="detail-stat-label">${escapeDetailText(label)}</span>
-            <strong class="detail-stat-value">${escapeDetailText(value)}</strong>
-        </article>
-    `;
-}
-
-function getScreenshotCaption(item, index) {
-    return {
-        title: item?.title || `Screen ${index + 1}`,
-        description: item?.description || 'Project screen preview.'
-    };
-}
-
-function getHostnameLabel(url) {
-    try {
-        return new URL(url).hostname.replace(/^www\./, '');
-    } catch (error) {
-        return 'Published privately';
-    }
-}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}

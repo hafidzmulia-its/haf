@@ -1,5 +1,59 @@
 window.portfolioProjects = [
     {
+        slug: 'sidedikk',
+        title: 'Sidedikk',
+        period: '2026',
+        sortKey: 20260821,
+        category: 'Education / School System',
+        categories: ['laravel', 'education', 'systems'],
+        featured: true,
+        role: 'Fullstack Developer',
+        status: 'Live',
+        repoVisibility: 'Public',
+        liveUrl: 'https://sidedikk.my.id',
+        repoUrl: 'https://github.com/hafidzmulia-its/sidedikk',
+        coverImage: '',
+        coverLabel: 'Sidedikk',
+        tags: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS'],
+        summary: 'School information system with admin workflows, data management, and operational dashboards.'
+    },
+    {
+        slug: 'portal-tpq',
+        title: 'Portal TPQ',
+        period: '2026',
+        sortKey: 20260815,
+        category: 'Education / TPQ Management',
+        categories: ['laravel', 'education', 'systems'],
+        featured: true,
+        role: 'Fullstack Developer',
+        status: 'Live',
+        repoVisibility: 'Private',
+        liveUrl: 'https://tpqnh.my.id',
+        repoUrl: '',
+        coverImage: '',
+        coverLabel: 'Portal TPQ',
+        tags: ['Laravel', 'PHP', 'MySQL', 'Blade'],
+        summary: 'TPQ management portal for students, teachers, and reporting workflows with structured admin operations.'
+    },
+    {
+        slug: 'sadariyuk',
+        title: 'SADARIYuk',
+        period: '2026',
+        sortKey: 20260520,
+        category: 'Health-Tech / Education Platform',
+        categories: ['nextjs', 'health', 'education'],
+        featured: true,
+        role: 'Fullstack Developer',
+        status: 'Live',
+        repoVisibility: 'Private',
+        liveUrl: 'https://sadariyul.vercel.app',
+        repoUrl: '',
+        coverImage: '',
+        coverLabel: 'SADARIYuk',
+        tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Coze API'],
+        summary: 'Breast self-examination (SADARI) education platform with guided screening flow and chatbot assistance.'
+    },
+    {
         slug: 'arahbelajar',
         title: 'ArahBelajar',
         period: '2026',
@@ -708,6 +762,84 @@ const projectDetailMap = {
             { title: 'Homepage', description: 'Main user-facing landing page for the prenatal education platform.' },
             { title: 'Learning Module', description: 'Educational materials or test workflow inside the product.' },
             { title: 'Admin or Progress View', description: 'Supplementary interface showing platform management or user progression.' }
+        ]
+    },
+    sidedikk: {
+        categories: ['featured', 'laravel', 'education', 'systems'],
+        domain: 'Education / School Information System',
+        mediaFolder: 'sidedikk',
+        overview: [
+            'Sidedikk is a school information system built for day-to-day administrative operations.',
+            'The platform focuses on structured data workflows and dashboard visibility for internal users.'
+        ],
+        highlights: [
+            'Built admin workflows for school operational data.',
+            'Implemented Laravel-based CRUD and role-aware dashboards.',
+            'Latest portfolio update as of August 2026.'
+        ],
+        stack: {
+            Frontend: 'Blade, Tailwind CSS',
+            Backend: 'Laravel 12, PHP 8.2',
+            Data: 'MySQL',
+            Auth: 'Laravel Breeze / session',
+            Extras: 'Admin workflows, operational dashboards'
+        },
+        scenes: [
+            { title: 'Dashboard', description: 'Main school dashboard and operational overview.' },
+            { title: 'Data Workflow', description: 'Core admin or data-management interface inside the system.' },
+            { title: 'Detail View', description: 'Supporting screen showing detailed records or management flow.' }
+        ]
+    },
+    'portal-tpq': {
+        categories: ['featured', 'laravel', 'education', 'systems'],
+        domain: 'Education / TPQ Management Portal',
+        mediaFolder: 'portal-tpq',
+        overview: [
+            'Portal TPQ is a management portal for TPQ (Quran learning center) operations, covering students, teachers, and reporting.',
+            'The build emphasizes practical school workflows rather than a static informational site.'
+        ],
+        highlights: [
+            'Designed TPQ-specific workflows for students and teachers.',
+            'Built Laravel-based portal with structured reporting.',
+            'Represents current education-system delivery.'
+        ],
+        stack: {
+            Frontend: 'Blade, Tailwind CSS, Alpine.js',
+            Backend: 'Laravel 12, PHP 8.2',
+            Data: 'MySQL',
+            Auth: 'Laravel session / Breeze',
+            Extras: 'Reporting workflows, admin dashboards'
+        },
+        scenes: [
+            { title: 'Dashboard', description: 'Main TPQ portal dashboard.' },
+            { title: 'Management View', description: 'Student or teacher management interface.' },
+            { title: 'Report View', description: 'Reporting or recap screen for operational use.' }
+        ]
+    },
+    sadariyuk: {
+        categories: ['featured', 'nextjs', 'health', 'education'],
+        domain: 'Health Education / SADARI Platform',
+        mediaFolder: 'sadariyuk',
+        overview: [
+            'SADARIYuk is a health-education platform focused on breast self-examination (SADARI) awareness and guided screening.',
+            'The product combines educational content, self-check flow, and chatbot support for a practical health-tech delivery.'
+        ],
+        highlights: [
+            'Built guided SADARI self-examination flow.',
+            'Integrated educational content with screening interaction.',
+            'Extended health-tech portfolio with preventive-care focus.'
+        ],
+        stack: {
+            Frontend: 'Next.js 16, TypeScript, Tailwind CSS',
+            Backend: 'Next.js app architecture',
+            Data: 'Appwrite / Firebase',
+            Auth: 'App-managed auth',
+            Extras: 'Coze API, guided screening workflow'
+        },
+        scenes: [
+            { title: 'Landing', description: 'Entry screen for SADARI education and awareness.' },
+            { title: 'Screening Flow', description: 'Core self-examination or guidance interface.' },
+            { title: 'Result / Education', description: 'Follow-up screen with results or educational content.' }
         ]
     },
     'smartbalita-app': {
