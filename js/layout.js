@@ -2,19 +2,14 @@ const siteHeaderHTML = `
 <nav class="nav-fixed transition-smooth bg-background/95 backdrop-blur-md shadow-md">
   <div class="container">
     <div class="nav-container">
-      <button class="nav-brand font-montserrat" onclick="window.location.href='index.html#home'">
-                        haf<span class="text-gradient">.</span>
-                    </button>
+      <button class="nav-brand font-montserrat" onclick="window.location.href='index.html#home'">haf<span class="text-gradient">.</span></button>
       <div class="nav-menu" id="site-nav-menu">
         <a class="nav-link" href="index.html#about" data-nav="about">About</a>
         <a class="nav-link" href="index.html#experience" data-nav="experience">Experience</a>
-        <a class="nav-link" href="index.html#education" data-nav="education">Education</a>
-        <a class="nav-link" href="index.html#skills" data-nav="skills">Skills</a>
-        <a class="nav-link" href="index.html#projects" data-nav="projects">Projects</a>
         <a class="nav-link" href="portfolio.html" data-nav="portfolio">Portfolio</a>
         <a class="nav-link" href="index.html#contact" data-nav="contact">Contact</a>
       </div>
-      <button class="mobile-menu-btn" id="site-mobile-btn" aria-label="menu">
+      <button class="mobile-menu-btn" id="site-mobile-btn" aria-label="menu" aria-expanded="false">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
       </button>
     </div>
@@ -27,7 +22,8 @@ const siteFooterHTML = `
     <div class="footer-content">
       <div class="footer-info">
         <h3 class="footer-title font-montserrat">Hafidz Mulia</h3>
-        <p class="footer-subtitle">Product Builder | Technical Problem Solver</p>
+        <p class="footer-subtitle">Software Developer | Empathetic Problem Solver</p>
+        <p style="margin:.4rem 0 0;font-size:.9rem;opacity:.9;"><a href="mailto:hafidzmuliia@gmail.com" style="color:#fff;text-decoration:underline;">hafidzmuliia@gmail.com</a></p>
       </div>
       <div class="footer-social">
         <a href="https://github.com/hafidzmulia-its" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -46,6 +42,7 @@ const siteFooterHTML = `
     </div>
     <div class="footer-bottom">
       <p class="footer-copyright">Serving people through software, systems thinking, and practical teaching.<br>&copy; 2026 Hafidz Mulia. All rights reserved.</p>
+      
     </div>
   </div>
 </footer>`;
@@ -54,27 +51,60 @@ const siteFooterHTML = `
   function inject(){
     const h = document.getElementById('site-header');
     const f = document.getElementById('site-footer');
-    if(h) h.innerHTML = siteHeaderHTML;
-    if(f) f.innerHTML = siteFooterHTML;
-    const path = location.pathname.split('/').pop() || 'index.html';
+    if(h && !h.innerHTML.trim()) h.innerHTML = siteHeaderHTML;
+    else if(h && h.innerHTML.trim() && !h.querySelector('#site-nav-menu')) h.innerHTML = siteHeaderHTML;
+    if(f && !f.innerHTML.trim()) f.innerHTML = siteFooterHTML;
+    else if(f && f.innerHTML.trim() && !f.querySelector('.footer-content')) f.innerHTML = siteFooterHTML;
+    const path = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
     const isPortfolio = path === 'portfolio.html' || path.includes('portfolio');
     const isDetail = path === 'porto-show.html';
     document.querySelectorAll('#site-nav-menu .nav-link').forEach(a=>{
-      const href = a.getAttribute('href')||'';
+      const href = (a.getAttribute('href')||'').toLowerCase();
       if((isPortfolio || isDetail) && href.includes('portfolio.html')) a.classList.add('active');
-      if(!isPortfolio && !isDetail && href.includes('#projects') && path==='index.html') a.classList.remove('active');
-      if(isPortfolio || isDetail) a.style.color = href.includes('portfolio.html') ? 'var(--primary)' : '';
-      if((isPortfolio || isDetail) && href.includes('portfolio.html')) a.style.background = 'rgba(124,58,237,.08)';
+      if((isPortfolio || isDetail) && href.includes('portfolio.html')){ a.style.color='var(--primary)'; a.style.background='rgba(124,58,237,.08)'; }
     });
-    const btn = document.getElementById('site-mobile-btn');
-    const menu = document.getElementById('site-nav-menu');
-    if(btn && menu){
-      btn.addEventListener('click', ()=>{ menu.classList.toggle('nav-menu-open'); btn.classList.toggle('active'); });
-    }
-    document.querySelectorAll('#site-nav-menu .nav-link').forEach(a=>{
-      a.addEventListener('click', ()=>{ menu && menu.classList.remove('nav-menu-open'); const b=document.getElementById('site-mobile-btn'); b&&b.classList.remove('active'); });
-    });
+    // hamburger helpers (also used by inline fallback)
+    window.hafToggleMenu = function(){
+      const m=document.getElementById('site-nav-menu'), b=document.getElementById('site-mobile-btn');
+      if(!m||!b) return;
+      const open=m.classList.toggle('nav-menu-open');
+      b.classList.toggle('active', open);
+      b.setAttribute('aria-expanded', open?'true':'false');
+      document.body.style.overflow=open?'hidden':'';
+      if(open){ m.style.display='flex'; m.style.visibility='visible'; m.style.opacity='1'; m.style.transform='translateY(0)'; }
+      else { m.style.display=''; m.style.visibility=''; m.style.opacity=''; m.style.transform=''; }
+    };
+    window.hafCloseMenu = function(){
+      const m=document.getElementById('site-nav-menu'), b=document.getElementById('site-mobile-btn');
+      if(!m||!b) return;
+      m.classList.remove('nav-menu-open'); b.classList.remove('active'); b.setAttribute('aria-expanded','false'); document.body.style.overflow=''; m.style.display=''; m.style.visibility=''; m.style.opacity=''; m.style.transform='';
+    };
   }
+  // immediate inject if placeholder already in DOM (script at bottom), plus DOMContentLoaded fallback
+  inject();
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', inject);
-  else inject();
+  else setTimeout(inject, 0);
+  // global delegation for hamburger (works even if header injected late, no double-toggle)
+  document.addEventListener('click', (e)=>{
+    const b=e.target.closest('#site-mobile-btn');
+    if(b){
+      e.preventDefault(); e.stopPropagation();
+      const m=document.getElementById('site-nav-menu');
+      const isOpen=m&&m.classList.contains('nav-menu-open');
+      if(isOpen) window.hafCloseMenu(); else window.hafToggleMenu();
+      return;
+    }
+    const m=document.getElementById('site-nav-menu');
+    if(m && m.classList.contains('nav-menu-open')){
+      const btn=document.getElementById('site-mobile-btn');
+      if(m.contains(e.target) || (btn && btn.contains(e.target))) return;
+      window.hafCloseMenu();
+    }
+  });
+  document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') window.hafCloseMenu(); });
+  window.addEventListener('resize', ()=>{ if(window.innerWidth>=768) window.hafCloseMenu(); });
+  document.addEventListener('click', (e)=>{
+    const a=e.target.closest('#site-nav-menu .nav-link');
+    if(a) window.hafCloseMenu();
+  });
 })();

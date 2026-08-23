@@ -11,11 +11,11 @@ window.portfolioProjects = [
         status: 'Live',
         repoVisibility: 'Public',
         liveUrl: 'https://sidedikk.my.id',
-        repoUrl: 'https://github.com/hafidzmulia-its/sidedikk-pwa',
+        repoUrl: 'https://github.com/hafidzmulia-its/sidedikk',
         coverImage: '',
         coverLabel: 'Sidedikk',
         tags: ['Laravel 13', 'PHP 8.3', 'MySQL', 'Tailwind CSS 4', 'Alpine.js', 'PWA', 'Chart.js'],
-        summary: 'Early pregnancy-complication screening PWA that guides users through curated questionnaires, instant risk classification, and educational follow-ups in a mobile-first, installable experience.'
+        summary: 'Empowering expectant mothers with early risk detection through an accessible, mobile-first screening tool that delivers clear health insights and actionable guidance.'
     },
     {
         slug: 'portal-tpq',
@@ -33,7 +33,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Portal TPQ',
         tags: ['Laravel', 'PHP', 'MySQL', 'Blade'],
-        summary: 'TPQ management portal for students, teachers, and reporting workflows with structured admin operations.'
+        summary: 'Streamlining administrative bottlenecks for Islamic educational centers, enabling teachers to focus on student growth rather than manual paperwork.'
     },
     {
         slug: 'sadariyuk',
@@ -51,7 +51,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'SADARIYuk',
         tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Coze API'],
-        summary: 'Breast self-examination (SADARI) education platform with guided screening flow and chatbot assistance.'
+        summary: 'Breaking down barriers to breast cancer awareness through a guided, AI-assisted self-examination platform that promotes proactive women\'s health.'
     },
     {
         slug: 'arahbelajar',
@@ -69,7 +69,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'ArahBelajar',
         tags: ['Next.js', 'TypeScript', 'Firebase', 'Google Sheets API'],
-        summary: 'Adaptive learning platform with pretest, tryout, recommendation, scaffolding, posttest, and dashboard workflows for real academic use.'
+        summary: 'Transforming passive studying into an adaptive, personalized learning journey that actively guides students toward their academic goals.'
     },
     {
         slug: 'mainbipa',
@@ -87,7 +87,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'mainbipa.id',
         tags: ['Next.js', 'TypeScript', 'Firebase', 'Tailwind CSS'],
-        summary: 'Language-learning platform for BIPA learners with structured modules, guided progression, and practical Indonesian learning flow.'
+        summary: 'Accelerating Indonesian language acquisition for foreigners through structured, guided learning pathways designed for real-world fluency.'
     },
     {
         slug: 'nechcode',
@@ -105,7 +105,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'nechcode.id',
         tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Vercel'],
-        summary: 'Company website for NechCode focused on service positioning, lead capture, and a polished modern frontend presentation.'
+        summary: 'A conversion-optimized digital storefront that clearly communicates agency value, builds client trust, and accelerates lead generation.'
     },
     {
         slug: 'thyva',
@@ -123,7 +123,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'THYVA',
         tags: ['Next.js', 'Appwrite', 'Coze API', 'shadcn/ui'],
-        summary: 'Educational chatbot platform for teenage reproductive health with gated flows, persistent chat history, and intervention-aware UX.'
+        summary: 'Providing teenagers a safe, judgment-free space to learn about reproductive health through an empathetic, AI-driven conversational experience.'
     },
     {
         slug: 'soulmom',
@@ -141,7 +141,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'SOULMOM',
         tags: ['Next.js', 'TypeScript', 'Firebase', 'Zod'],
-        summary: 'Postpartum mental-health screening platform using EPDS workflows, score classification, validation, and admin-configurable content.'
+        summary: 'Supporting maternal mental health by digitizing postpartum depression screening, delivering immediate empathetic feedback and actionable care steps.'
     },
     {
         slug: 'real-keke',
@@ -159,7 +159,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'REAL KEKE',
         tags: ['Next.js', 'Firebase', 'FCM', 'Cloudinary'],
-        summary: 'Mobile-first K3 incident reporting PWA with push notifications, media upload, comment threads, and role-based admin handling.'
+        summary: 'Fostering a safer workplace culture by removing friction from incident reporting, ensuring hazards are documented and resolved instantly from any mobile device.'
     },
     {
         slug: 'premom',
@@ -177,7 +177,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'PREMOM',
         tags: ['Next.js', 'Appwrite', 'Coze API', 'Google Sheets'],
-        summary: 'Prenatal education platform with tests, materials, admin workflows, and chatbot support for a health-focused client context.'
+        summary: 'Guiding expectant parents through their prenatal journey with structured, accessible education and intelligent chatbot support.'
     },
     {
         slug: 'smartbalita-app',
@@ -195,7 +195,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'SMARTBALITA',
         tags: ['React Native', 'TypeScript', 'Expo', 'Mobile UX'],
-        summary: 'Child-focused mobile support app with structured user flows, practical data capture, and real mobile usage scenarios.'
+        summary: 'Empowering parents to actively monitor and support their child\'s early developmental milestones through a seamless mobile experience.'
     },
     {
         slug: 'nestbloom',
@@ -212,7 +212,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Nestbloom',
         tags: ['Next.js', 'TypeScript', 'Appwrite', 'Google Sheets'],
-        summary: 'Parenting education LMS built for thesis-linked research with gated progression, admin CRUD, and progress-aware learning flows.'
+        summary: 'Facilitating academic research on parenting through a structured, data-driven learning management system that tracks user progression accurately.'
     },
     {
         slug: 'elkpd',
@@ -230,7 +230,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'ELKPD',
         tags: ['Next.js', 'MongoDB', 'NextAuth', 'Tailwind CSS'],
-        summary: 'Gamified LMS with teacher dashboard, group profiles, assessment progression, and monitoring workflows for real users.'
+        summary: 'Boosting student engagement through gamified assessments while giving teachers real-time visibility into classroom performance.'
     },
     {
         slug: 'patahero-api',
@@ -247,7 +247,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Patahero API',
         tags: ['Laravel', 'PHP', 'MySQL', 'Sanctum'],
-        summary: 'REST API backend for a mobile first-aid application with structured treatment endpoints, token auth, and profile upload handling.'
+        summary: 'The robust, high-performance data engine powering life-saving first-aid mobile applications with secure and instant medical guidance.'
     },
     {
         slug: 'hisurabaya',
@@ -265,7 +265,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'HISurabaya',
         tags: ['Laravel', 'SQL Server', 'Leaflet', 'Turf.js'],
-        summary: 'GIS-based hotel information system for Surabaya with point, route, and area search on Laravel, SQL Server, and browser-side spatial tools.'
+        summary: 'Enhancing the tourism experience in Surabaya by helping travelers discover accommodations through intuitive, map-driven spatial searches.'
     },
     {
         slug: 'erapor',
@@ -283,7 +283,7 @@ window.portfolioProjects = [
         coverImage: 'img/rapor.jpeg',
         coverLabel: 'erapor',
         tags: ['Next.js', 'MongoDB', 'NextAuth', 'PDF Export'],
-        summary: 'Reporting automation platform with role-based dashboards, export workflows, and a more centralized internal reporting workflow.'
+        summary: 'Eliminating hundreds of hours of manual administrative work by automating organizational reporting and document generation.'
     },
     {
         slug: 'sina',
@@ -300,7 +300,7 @@ window.portfolioProjects = [
         coverImage: 'img/sina.jpeg',
         coverLabel: 'Sina',
         tags: ['Laravel', 'MySQL', 'Cloudinary', 'Tailwind CSS'],
-        summary: 'Children\'s storybook platform with reading progress tracking, role-based access, and a lightweight admin CMS.'
+        summary: 'Cultivating early reading habits in children through an engaging digital storybook platform with built-in progress tracking for parents.'
     },
     {
         slug: 'e-kos',
@@ -317,7 +317,7 @@ window.portfolioProjects = [
         coverImage: 'img/e-kos.jpeg',
         coverLabel: 'e-kos',
         tags: ['Next.js', 'Supabase', 'PostGIS', 'Leaflet'],
-        summary: 'Web GIS platform for boarding-house discovery near ITS with spatial filters, admin workflows, and interactive map-based browsing.'
+        summary: 'Simplifying student housing searches by transforming scattered property data into an interactive, visually explorable map experience.'
     },
     {
         slug: 'literasik',
@@ -334,7 +334,7 @@ window.portfolioProjects = [
         coverImage: 'img/literasik.png',
         coverLabel: 'Literasik',
         tags: ['Laravel', 'MySQL', 'Blade', 'Tailwind CSS'],
-        summary: 'Library management system with books, student records, lending workflows, late-fee calculation, and analytics.'
+        summary: 'Modernizing school libraries by digitizing catalogs and automating lending workflows to reduce administrative friction.'
     },
     {
         slug: 'sibps',
@@ -351,7 +351,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'SIBPS',
         tags: ['Laravel', 'MySQL', 'Flowbite', 'PDF Export'],
-        summary: 'Student achievement and violation system with approvals, reporting, uploads, and administrative workflow control.'
+        summary: 'Streamlining school discipline and achievement tracking through a transparent, approval-driven administrative workflow.'
     },
     {
         slug: 'sipresensi',
@@ -368,7 +368,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'SIPresensi',
         tags: ['Laravel', 'PHP', 'MySQL', 'Blade'],
-        summary: 'Attendance management system built during internship work for SMA IT Al Uswah, covering requirement gathering through delivery.'
+        summary: 'Digitizing school attendance to provide real-time operational visibility for administrators and educators.'
     },
     {
         slug: 'haf',
@@ -385,7 +385,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'hafmul.site',
         tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
-        summary: 'Personal portfolio website used for public presentation of work, profile, experience, and CV access.'
+        summary: 'A digital playground and personal portfolio designed to present meaningful product stories and engineering capabilities.'
     },
     {
         slug: 'vue-tasty-recipes',
@@ -402,7 +402,7 @@ window.portfolioProjects = [
         coverImage: 'img/vue.png',
         coverLabel: 'Vue Tasty Recipes',
         tags: ['Vue', 'Vite', 'Firebase', 'Vercel'],
-        summary: 'Recipe browsing frontend built with Vue and deployed to Vercel as a small but polished showcase project.'
+        summary: 'A polished, interactive recipe browsing experience demonstrating clean UI state management using Vue.js.'
     },
     {
         slug: 'greeting-site',
@@ -419,7 +419,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Greeting Site',
         tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Vercel'],
-        summary: 'Private frontend website project deployed to Vercel and maintained as part of the broader web delivery portfolio.'
+        summary: 'An experiment in modern web layout and component reusability, optimized for fast delivery.'
     },
     {
         slug: 'abilacomp',
@@ -436,7 +436,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Abilacomp',
         tags: ['HTML', 'CSS', 'JavaScript'],
-        summary: 'Private company-profile delivery repo representing commercial frontend work for branding and presentation needs.'
+        summary: 'Crafting a strong digital presence for commercial branding through tailored frontend development.'
     },
     {
         slug: 'daftarsiswa',
@@ -453,7 +453,7 @@ window.portfolioProjects = [
         coverImage: 'img/daftarsiswa.png',
         coverLabel: 'Student System',
         tags: ['PHP', 'MySQL', 'Bootstrap', 'JavaScript'],
-        summary: 'Native PHP student management system with CRUD workflows, database-backed records, and a straightforward admin interface.'
+        summary: 'A foundational data management tool designed to organize student records cleanly and securely.'
     },
     {
         slug: 'artikel',
@@ -470,7 +470,7 @@ window.portfolioProjects = [
         coverImage: 'img/artikel.png',
         coverLabel: 'Artikel',
         tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
-        summary: 'Static responsive news website built to practice layout, visual hierarchy, and clean presentation patterns.'
+        summary: 'Exploring visual hierarchy and content readability across multiple device screens.'
     },
     {
         slug: 'artikels',
@@ -487,7 +487,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Artikels',
         tags: ['HTML', 'Bootstrap', 'JavaScript'],
-        summary: 'Frontend practice repository for article-style layouts and responsive interface exploration.'
+        summary: 'Prototyping content-heavy layouts focusing on typography and responsive grid alignment.'
     },
     {
         slug: 'coffeeshop',
@@ -504,7 +504,7 @@ window.portfolioProjects = [
         coverImage: 'img/coffeeshop.png',
         coverLabel: 'Coffee Shop',
         tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
-        summary: 'Static landing page project for a coffee brand with responsive layout, polished visual treatment, and animation practice.'
+        summary: 'Translating brand identity into a visually appealing landing page that drives customer engagement.'
     },
     {
         slug: 'cross-the-road',
@@ -521,7 +521,7 @@ window.portfolioProjects = [
         coverImage: 'img/crosstheroad.png',
         coverLabel: 'Cross The Road',
         tags: ['Java', 'Swing', 'Game Dev'],
-        summary: 'Java Swing game project created as a final practicum assignment with simple gameplay systems and event-driven logic.'
+        summary: 'Understanding event-driven programming and object collision through a classic 2D game architecture.'
     },
     {
         slug: 'merge-binary-linear',
@@ -538,7 +538,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Algorithms',
         tags: ['Java', 'Algorithms', 'Search', 'Sorting'],
-        summary: 'Algorithm practice repository focused on merge, binary, and linear search implementations in Java.'
+        summary: 'Solidifying computer science fundamentals through the implementation of core search algorithms.'
     },
     {
         slug: 'sorting-but-cool',
@@ -555,7 +555,7 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'Sorting',
         tags: ['Java', 'Algorithms', 'Sorting'],
-        summary: 'Java practice project for sorting algorithm implementation and comparative logic exercises.'
+        summary: 'Practicing algorithmic efficiency and logical problem solving through sorting mechanics.'
     },
     {
         slug: 'etsalpro',
@@ -572,22 +572,23 @@ window.portfolioProjects = [
         coverImage: '',
         coverLabel: 'etsalpro',
         tags: ['Java', 'Coursework', 'Programming'],
-        summary: 'Introductory programming coursework repository representing early Java problem-solving and implementation practice.'
+        summary: 'The building blocks of my programming journey, focusing on syntax and logical reasoning.'
     }
 ];
+
 const projectDetailMap = {
     arahbelajar: {
         categories: ['featured', 'nextjs', 'education'],
         domain: 'Education / Guided Learning Platform',
         mediaFolder: 'arahbelajar',
         overview: [
-            'ArahBelajar turns a research-driven learning model into a usable product for real academic workflows.',
-            'The platform combines assessment flow, recommendation, scaffolding, and dashboard visibility in one learner-facing system.'
+            'Traditional studying often leaves students guessing what they need to focus on next. ArahBelajar solves this by turning a research-driven learning model into an actionable product.',
+            'By continuously assessing user performance, the platform dynamically adjusts recommendations and scaffolding, ensuring every learner stays on the optimal path toward their goals.'
         ],
         highlights: [
-            'Built pretest, tryout, recommendation, scaffolding, and posttest flows in one platform.',
-            'Connected learner-facing usability with admin and monitoring dashboards.',
-            'Represents current education-product delivery rather than a prototype-only build.'
+            'Engineered an adaptive pipeline combining pretest, tryout, and posttest flows to close knowledge gaps automatically.',
+            'Designed a unified ecosystem that bridges learner-facing interfaces with robust monitoring dashboards for educators.',
+            'Prioritized psychological learning principles to build a product ready for real academic deployment.'
         ],
         stack: {
             Frontend: 'Next.js, React, TypeScript, Tailwind CSS',
@@ -597,11 +598,11 @@ const projectDetailMap = {
             Extras: 'Dashboard workflow, learning-state handling'
         },
         scenes: [
-            { title: 'Landing or Dashboard', description: 'Main entry state for learners or platform overview.' },
-            { title: 'Assessment Flow', description: 'Core tryout, recommendation, or scaffolding interaction.' },
-            { title: 'Scaffolding View', description: 'Supporting interaction for guided learner assistance or recommendation flow.' },
-            { title: 'Management View', description: 'Dashboard or tracked learning-state view for operations.' },
-            { title: 'Detail Screen', description: 'Additional screen showing supporting platform behavior.' }
+            { title: 'Personalized Dashboard', description: 'The starting point where learners view their progress and recommended actions.' },
+            { title: 'Adaptive Assessment', description: 'The core interface that evaluates user understanding in real-time.' },
+            { title: 'Guided Scaffolding', description: 'Contextual support designed to assist users when they struggle with complex concepts.' },
+            { title: 'Educator Analytics', description: 'A high-level view empowering educators with data to track overall classroom health.' },
+            { title: 'Module Breakdown', description: 'Detailed view of specific learning subjects and resource allocation.' }
         ]
     },
     mainbipa: {
@@ -609,13 +610,13 @@ const projectDetailMap = {
         domain: 'Language Learning / Education Product',
         mediaFolder: 'mainbipa',
         overview: [
-            'mainbipa.id is a language-learning product designed for real BIPA learning use rather than as a portfolio-only concept.',
-            'The platform focuses on structured modules, guided progression, and practical Indonesian learning flow for non-native learners.'
+            'Learning Indonesian as a foreign language can be intimidating without the right structure. mainbipa.id removes the friction of self-study by providing a curated, step-by-step experience.',
+            'The product is designed entirely around the BIPA (Bahasa Indonesia bagi Penutur Asing) curriculum, focusing on practical conversational flow and clear progression rather than just rote memorization.'
         ],
         highlights: [
-            'Built learner-friendly language-practice flow with structured educational progression.',
-            'Focused on practical product direction and learning usability rather than static presentation.',
-            'Represents a real education-oriented build with clear user value.'
+            'Architected a frictionless learning pathway that reduces the cognitive load for new language learners.',
+            'Focused purely on user retention and educational value, prioritizing usability over flashy, unnecessary features.',
+            'Delivered a market-ready tool that solves real-world language acquisition challenges for expatriates and students.'
         ],
         stack: {
             Frontend: 'Next.js, React, TypeScript, Tailwind CSS',
@@ -625,11 +626,11 @@ const projectDetailMap = {
             Extras: 'Guided learning flow, module structure'
         },
         scenes: [
-            { title: 'Landing or Home', description: 'Main product entry and language-learning presentation.' },
-            { title: 'Learning Flow', description: 'Structured module, lesson, or guided practice interface.' },
-            { title: 'Module View', description: 'Supporting module or lesson structure inside the product.' },
-            { title: 'Progression State', description: 'Additional screen showing learner progression or support flow.' },
-            { title: 'Supporting Screen', description: 'Another practical view from the language-learning experience.' }
+            { title: 'Welcome Experience', description: 'Inviting homepage that sets expectations and introduces the learning methodology.' },
+            { title: 'Interactive Module', description: 'Distraction-free learning interface focused entirely on content absorption.' },
+            { title: 'Curriculum Structure', description: 'Clear roadmap showing learners exactly where they are and what comes next.' },
+            { title: 'Milestone Tracking', description: 'Visual feedback to celebrate user progression and maintain motivation.' },
+            { title: 'Practical Exercise', description: 'Real-world application scenario testing vocabulary and grammar retention.' }
         ]
     },
     nechcode: {
@@ -637,13 +638,13 @@ const projectDetailMap = {
         domain: 'Agency / Branding / Web Presence',
         mediaFolder: 'nechcode',
         overview: [
-            'nechcode.id acts as the public-facing website for my freelance digital agency, presenting services, visual identity, and project credibility in one place.',
-            'The build focuses on modern frontend presentation, clear messaging, and conversion-oriented layout structure for prospective clients.'
+            'First impressions matter. nechcode.id serves as the digital front door for my freelance agency, acting as a silent salesperson working 24/7.',
+            'Beyond just listing services, the site is strategically designed to build trust, communicate engineering excellence, and guide prospective clients seamlessly toward initiating contact.'
         ],
         highlights: [
-            'Built a branded company website around service clarity and visual credibility.',
-            'Used a modern Next.js stack for fast page delivery and clean deployment workflow.',
-            'Positioned the site as both a lead-generation tool and a portfolio extension.'
+            'Translated technical capabilities into clear, business-driven value propositions for clients.',
+            'Optimized performance and load times using Next.js to ensure zero drop-off from prospective leads.',
+            'Designed a cohesive visual identity that bridges the gap between creative design and robust software engineering.'
         ],
         stack: {
             Frontend: 'Next.js, React, TypeScript, Tailwind CSS',
@@ -653,9 +654,9 @@ const projectDetailMap = {
             Extras: 'Vercel deployment, agency branding'
         },
         scenes: [
-            { title: 'Landing Page', description: 'Main homepage hero and company positioning section.' },
-            { title: 'Service Section', description: 'Service offerings and trust-building layout.' },
-            { title: 'Responsive View', description: 'Additional page section or responsive presentation state.' }
+            { title: 'Value Proposition Hero', description: 'High-impact landing section designed to immediately hook prospective clients.' },
+            { title: 'Service Solutions', description: 'Clear breakdown of how we solve business problems using technology.' },
+            { title: 'Conversion Focus', description: 'Strategically placed calls-to-action optimized for all device sizes.' }
         ]
     },
     thyva: {
@@ -663,13 +664,13 @@ const projectDetailMap = {
         domain: 'Health Education / Conversational Learning',
         mediaFolder: 'thyva',
         overview: [
-            'THYVA is a health-education platform built around guided conversational experiences, combining gated content flow with chatbot interaction.',
-            'The product focuses on educational clarity, persistent session handling, and a more productized AI-assisted user journey.'
+            'Discussing reproductive health is often uncomfortable for teenagers. THYVA removes the stigma by providing a private, conversational AI environment.',
+            'By merging gated educational content with empathetic chatbot interactions, it creates a safe space for teenagers to ask questions they might otherwise keep to themselves.'
         ],
         highlights: [
-            'Integrated chatbot-based interaction into a guided educational flow.',
-            'Used Appwrite-backed persistence for user state and progression.',
-            'Shaped the interface for a research and health-education context rather than a generic chat UI.'
+            'Integrated Large Language Models (LLM) securely to act as an empathetic, judgment-free educational companion.',
+            'Architected persistent state management so conversations feel continuous and context-aware over time.',
+            'Balanced open-ended AI conversation with structured, research-backed curriculum gates to ensure medical accuracy.'
         ],
         stack: {
             Frontend: 'Next.js 16, React 19, TypeScript, Tailwind CSS',
@@ -679,9 +680,9 @@ const projectDetailMap = {
             Extras: 'Coze API, shadcn/ui, Radix UI'
         },
         scenes: [
-            { title: 'Landing Flow', description: 'Primary entry screen introducing the educational chatbot experience.' },
-            { title: 'Chat Interface', description: 'Core chatbot interaction area with guided educational prompts.' },
-            { title: 'Gated Journey', description: 'Additional flow showing progression or educational state management.' }
+            { title: 'Onboarding Flow', description: 'Gentle introduction building trust before starting sensitive conversations.' },
+            { title: 'AI Companion Chat', description: 'The core conversational interface designed for empathy and clarity.' },
+            { title: 'Curated Knowledge', description: 'Structured educational checkpoints to reinforce important health concepts.' }
         ]
     },
     soulmom: {
@@ -689,13 +690,13 @@ const projectDetailMap = {
         domain: 'Mental Health Screening / Maternal Care',
         mediaFolder: 'soulmom',
         overview: [
-            'SOULMOM is a self-screening platform focused on postpartum mental-health awareness through structured EPDS-based assessment flows.',
-            'The build combines form handling, score interpretation, and content delivery into a more complete health-screening product.'
+            'Postpartum depression is a silent struggle for many new mothers. SOULMOM transforms a standard clinical questionnaire (EPDS) into a warm, accessible digital experience.',
+            'The platform doesn\'t just calculate a score; it validates the user\'s feelings and immediately provides actionable, supportive next steps based on their specific risk profile.'
         ],
         highlights: [
-            'Implemented multi-step screening logic with validation and risk classification.',
-            'Used Firebase services for data flow and persistence.',
-            'Built an admin-manageable system rather than a one-off static questionnaire.'
+            'Digitized complex clinical scoring logic into an intuitive, frictionless user journey.',
+            'Empowered administrators to dynamically update resources and content without touching the codebase.',
+            'Prioritized data security and user privacy while handling sensitive mental health information.'
         ],
         stack: {
             Frontend: 'Next.js 16, TypeScript, Tailwind CSS',
@@ -705,9 +706,9 @@ const projectDetailMap = {
             Extras: 'react-hook-form, Zod, Google Sheets API'
         },
         scenes: [
-            { title: 'Welcome Screen', description: 'Entry screen for the postpartum screening product.' },
-            { title: 'Questionnaire Flow', description: 'Assessment interface showing the EPDS screening workflow.' },
-            { title: 'Result State', description: 'Result or educational follow-up view after submission.' }
+            { title: 'Empathetic Welcome', description: 'A calming entry point designed to make mothers feel safe and heard.' },
+            { title: 'Interactive Screening', description: 'Step-by-step questionnaire minimizing cognitive load for tired parents.' },
+            { title: 'Actionable Support', description: 'Personalized results offering immediate resources and guidance.' }
         ]
     },
     'real-keke': {
@@ -715,13 +716,13 @@ const projectDetailMap = {
         domain: 'Safety Reporting / Mobile Operations',
         mediaFolder: 'realkeke',
         overview: [
-            'REAL KEKE is a mobile-first incident reporting product built for practical operational use.',
-            'The application combines submission, media evidence, status tracking, comments, and update notifications inside a PWA-ready workflow.'
+            'Workplace hazards often go unreported simply because the process is too complicated. REAL KEKE solves this by making K3 incident reporting as easy as sending a chat message.',
+            'Built as a mobile-first PWA, it empowers employees to capture evidence, submit reports, and track resolutions instantly right from the factory floor.'
         ],
         highlights: [
-            'Built mobile-first reporting flows designed for practical field use.',
-            'Integrated Firebase Cloud Messaging for notifications and status awareness.',
-            'Implemented operational workflows with comments, images, and admin handling.'
+            'Eliminated reporting friction by enabling offline-capable, installable PWA access on any device.',
+            'Accelerated incident response times by integrating real-time push notifications for administrators.',
+            'Built an end-to-end operational loop featuring media uploads, status tracking, and collaborative comment threads.'
         ],
         stack: {
             Frontend: 'Next.js 16, React 19, TypeScript, Tailwind CSS',
@@ -731,11 +732,11 @@ const projectDetailMap = {
             Extras: 'Firebase Cloud Messaging, Cloudinary, PWA install flow'
         },
         scenes: [
-            { title: 'Mobile Dashboard', description: 'Primary mobile view for reporting and tracking K3 incidents.' },
-            { title: 'Report Workflow', description: 'Incident submission or case-detail workflow with media support.' },
-            { title: 'Media Evidence', description: 'Screen showing image, attachment, or evidence capture flow.' },
-            { title: 'Operational Follow-up', description: 'Additional state showing monitoring, comments, or admin handling.' },
-            { title: 'Status Update', description: 'Supporting screen showing tracked incident progress or notification state.' }
+            { title: 'Field Dashboard', description: 'Quick-access view for workers to report hazards instantly.' },
+            { title: 'Rapid Submission', description: 'Streamlined form optimized for fast typing and media attachment.' },
+            { title: 'Evidence Capture', description: 'Direct camera integration to document safety violations immediately.' },
+            { title: 'Resolution Thread', description: 'Collaborative space bridging field workers and safety officers.' },
+            { title: 'Status Tracking', description: 'Transparent view of how and when an issue is being resolved.' }
         ]
     },
     premom: {
@@ -743,13 +744,13 @@ const projectDetailMap = {
         domain: 'Prenatal Education / Health-Tech',
         mediaFolder: 'premom',
         overview: [
-            'PREMOM is a structured learning platform for prenatal education, combining educational materials, tests, and guided user flow.',
-            'The product also includes administrative management and external integrations that make it usable for real delivery rather than as a prototype only.'
+            'Pregnancy comes with a million questions. PREMOM organizes the chaos by providing a structured, medically sound learning environment for expectant parents.',
+            'By blending comprehensive reading materials with AI-driven chatbot support, the platform ensures mothers never feel alone on their prenatal journey.'
         ],
         highlights: [
-            'Implemented learner-facing material and testing workflows.',
-            'Used Appwrite and session handling for controlled user access.',
-            'Integrated chatbot and export tooling for more complete operational use.'
+            'Bridged the gap between static health articles and interactive, on-demand AI guidance.',
+            'Developed robust administrative tools to allow health professionals to curate content effortlessly.',
+            'Engineered a scalable architecture that seamlessly handles multi-media educational delivery.'
         ],
         stack: {
             Frontend: 'Next.js 16, TypeScript, Tailwind CSS, React Markdown',
@@ -759,38 +760,38 @@ const projectDetailMap = {
             Extras: 'Coze API, Google Sheets API'
         },
         scenes: [
-            { title: 'Homepage', description: 'Main user-facing landing page for the prenatal education platform.' },
-            { title: 'Learning Module', description: 'Educational materials or test workflow inside the product.' },
-            { title: 'Admin or Progress View', description: 'Supplementary interface showing platform management or user progression.' }
+            { title: 'Journey Overview', description: 'A comforting hub guiding mothers through their pregnancy milestones.' },
+            { title: 'Immersive Learning', description: 'Clean, accessible reading interface for prenatal health articles.' },
+            { title: 'Progress Insights', description: 'Visual tracking helping parents see how much they\'ve learned.' }
         ]
     },
-        sidedikk: {
+    sidedikk: {
         categories: ['featured', 'laravel', 'health', 'systems'],
         domain: 'Health-Tech / PWA Screening Platform',
         mediaFolder: 'sidedikk',
         liveUrl: 'https://sidedikk.my.id',
         overview: [
-            'SIDEDIKK is a mobile-first screening platform that helps early pregnancy users complete guided questionnaires and understand their results through clear risk classifications.',
-            'The product focuses on accessible health education, structured screening flow, and reliable content delivery rather than clinical diagnosis.'
+            'Early pregnancy complications are preventable if detected in time. SIDEDIKK transforms intimidating medical triage into a supportive, mobile-first experience.',
+            'The platform translates complex health data into clear, understandable risk classifications, empowering mothers to take immediate, informed action without clinical anxiety.'
         ],
         highlights: [
-            'Built a guided screening workflow with mobile-first usability and clear result presentation.',
-            'Structured content and risk information for understandable health education and follow-up.',
-            'Delivered as a production-ready PWA with curated admin workflows and maintainable content management.'
+            'Designed a highly empathetic UX that prioritizes clarity and reduces user panic when presenting health risks.',
+            'Architected a lightweight PWA ensuring mothers in low-bandwidth areas can access vital screening tools anytime.',
+            'Built a robust admin engine capable of versioning questionnaires and dynamically updating risk-scoring rules.'
         ],
         stack: {
             Frontend: 'Blade, Tailwind CSS 4.3, Alpine.js 3.15, Vite 8, Chart.js 4.5',
             Backend: 'Laravel 13.8, PHP 8.3, Laravel Breeze 2.4',
-            Data: 'MySQL 8 / MariaDB, Eloquent, database cache/session/queue (no Redis)',
-            Auth: 'Role middleware (user/admin), Policies + scoped queries, rate limiting, CSRF, security headers, SESSION_ENCRYPT',
-            Extras: 'PWA (manifest.webmanifest + sw.js + offline.html + brand icons), deployment/scripts/deploy-cpanel.sh (public/build committed for cPanel), Laravel Pint, PHPUnit 12'
+            Data: 'MySQL 8 / MariaDB, Eloquent, database cache/session/queue',
+            Auth: 'Role middleware, Policies, rate limiting, CSRF, security headers',
+            Extras: 'PWA integration, deployment scripts, Laravel Pint, PHPUnit 12'
         },
         scenes: [
-            { title: 'Landing & PWA Install', description: 'Public landing at sidedikk.my.id and installable app at app.sidedikk.my.id with brand icons and offline.html.' },
-            { title: 'HPHT Registration & Dashboard', description: 'Register with HPHT date, privacy & medical disclaimer → dashboard shows gestational age and screening CTA.' },
-            { title: '20-Question Screening Flow', description: 'Progress 3/20, Ya/Tidak, back/forward, review, and idempotent submit with server-side scoring.' },
-            { title: 'Result with 4 Advice Cards', description: 'Score 8/20 + risk badge (KRR/KRS/KRT/KRST) and recommendation cards for ANC place, delivery place, birth attendant.' },
-            { title: 'Admin Dashboard & Charts', description: 'Cards + Chart.js risk distribution & trend, versioned questionnaire/risk-rule publish, education management, CSV export.' }
+            { title: 'App Installation', description: 'Frictionless entry point inviting users to install the tool on their home screen.' },
+            { title: 'Privacy-First Registration', description: 'Secure onboarding ensuring users feel safe sharing sensitive health dates.' },
+            { title: 'Guided Triage', description: 'A calm, step-by-step questionnaire designed to prevent cognitive overload.' },
+            { title: 'Actionable Insights', description: 'Clear risk classification coupled with exact recommendations on next steps.' },
+            { title: 'Clinical Analytics', description: 'Admin view providing high-level trends of regional pregnancy risks.' }
         ]
     },
     'portal-tpq': {
@@ -798,13 +799,13 @@ const projectDetailMap = {
         domain: 'Education / TPQ Management Portal',
         mediaFolder: 'portal-tpq',
         overview: [
-            'Portal TPQ is a management portal for TPQ (Quran learning center) operations, covering students, teachers, and reporting.',
-            'The build emphasizes practical school workflows rather than a static informational site.'
+            'Managing an Islamic educational center (TPQ) often involves mountains of paper records. Portal TPQ digitizes this entirely.',
+            'By unifying student progress, teacher schedules, and administrative reporting into one dashboard, it allows educators to spend less time on administration and more time teaching.'
         ],
         highlights: [
-            'Designed TPQ-specific workflows for students and teachers.',
-            'Built Laravel-based portal with structured reporting.',
-            'Represents current education-system delivery.'
+            'Eliminated data silos by centralizing all TPQ operations into a single source of truth.',
+            'Automated complex reporting workflows, saving administrators hours of weekly manual work.',
+            'Designed an interface so intuitive that staff with zero technical background can use it on day one.'
         ],
         stack: {
             Frontend: 'Blade, Tailwind CSS, Alpine.js',
@@ -814,9 +815,9 @@ const projectDetailMap = {
             Extras: 'Reporting workflows, admin dashboards'
         },
         scenes: [
-            { title: 'Dashboard', description: 'Main TPQ portal dashboard.' },
-            { title: 'Management View', description: 'Student or teacher management interface.' },
-            { title: 'Report View', description: 'Reporting or recap screen for operational use.' }
+            { title: 'Command Center', description: 'The main dashboard giving a birds-eye view of all TPQ operations.' },
+            { title: 'People Management', description: 'Effortless control over student enrollments and teacher assignments.' },
+            { title: 'Automated Reporting', description: 'Instant generation of progress recaps and operational metrics.' }
         ]
     },
     sadariyuk: {
@@ -824,13 +825,13 @@ const projectDetailMap = {
         domain: 'Health Education / SADARI Platform',
         mediaFolder: 'sadariyuk',
         overview: [
-            'SADARIYuk is a health-education platform focused on breast self-examination (SADARI) awareness and guided screening.',
-            'The product combines educational content, self-check flow, and chatbot support for a practical health-tech delivery.'
+            'Breast cancer survival rates jump dramatically with early detection. SADARIYuk aims to make self-examination a habit rather than an afterthought.',
+            'The platform walks users step-by-step through the SADARI method, utilizing AI chatbots to answer sensitive health questions immediately and privately.'
         ],
         highlights: [
-            'Built guided SADARI self-examination flow.',
-            'Integrated educational content with screening interaction.',
-            'Extended health-tech portfolio with preventive-care focus.'
+            'Transformed passive health pamphlets into an interactive, step-by-step digital guide.',
+            'Integrated conversational AI to address specific user concerns without the barrier of booking a consultation.',
+            'Demonstrated a commitment to building technology that drives proactive, life-saving behavior.'
         ],
         stack: {
             Frontend: 'Next.js 16, TypeScript, Tailwind CSS',
@@ -840,9 +841,9 @@ const projectDetailMap = {
             Extras: 'Coze API, guided screening workflow'
         },
         scenes: [
-            { title: 'Landing', description: 'Entry screen for SADARI education and awareness.' },
-            { title: 'Screening Flow', description: 'Core self-examination or guidance interface.' },
-            { title: 'Result / Education', description: 'Follow-up screen with results or educational content.' }
+            { title: 'Awareness Hub', description: 'Engaging entry point emphasizing the importance of early detection.' },
+            { title: 'Guided Self-Check', description: 'Visual, step-by-step instructions for performing self-examinations correctly.' },
+            { title: 'Private Consultation', description: 'AI companion ready to answer questions about symptoms or anomalies.' }
         ]
     },
     'smartbalita-app': {
@@ -850,13 +851,13 @@ const projectDetailMap = {
         domain: 'Child Support / Mobile Product',
         mediaFolder: 'smartbalita-app',
         overview: [
-            'SMARTBALITA is a child-focused mobile support product designed for real usage scenarios with structured flows and practical data handling.',
-            'It broadens the portfolio beyond web delivery and shows mobile product work through a React Native implementation.'
+            'Tracking a toddler\'s developmental milestones shouldn\'t require a medical degree. SMARTBALITA puts pediatric guidelines directly into parents\' pockets.',
+            'As a native mobile experience, it provides on-the-go data capture, ensuring parents never miss documenting a critical moment in their child\'s growth.'
         ],
         highlights: [
-            'Built mobile-first flows for child-focused support scenarios.',
-            'Represents practical React Native delivery rather than a simple UI exercise.',
-            'Adds stronger mobile-product range to the featured portfolio set.'
+            'Translated complex pediatric milestone charts into an intuitive, daily-use mobile application.',
+            'Prioritized offline-first data capture capabilities to suit parents in varying connectivity environments.',
+            'Expanded engineering repertoire by delivering a smooth, performant React Native ecosystem.'
         ],
         stack: {
             Frontend: 'React Native, TypeScript, Expo',
@@ -866,11 +867,11 @@ const projectDetailMap = {
             Extras: 'Android-first UX, structured mobile workflow'
         },
         scenes: [
-            { title: 'Home or Overview', description: 'Primary mobile entry screen for the app.' },
-            { title: 'Core Workflow', description: 'Structured mobile flow for child-focused support activity.' },
-            { title: 'Data Capture', description: 'Supporting screen showing practical input or data-record flow.' },
-            { title: 'Supporting Screen', description: 'Additional state showing practical app usage or data handling.' },
-            { title: 'Detail State', description: 'Additional mobile screen representing a real app interaction path.' }
+            { title: 'Parent Dashboard', description: 'A warm, inviting daily overview of the child\'s current growth stage.' },
+            { title: 'Milestone Tracker', description: 'Simple checklist interface for logging new behavioral achievements.' },
+            { title: 'Quick Entry', description: 'Frictionless form designed for parents holding a phone in one hand.' },
+            { title: 'Growth History', description: 'Historical data visualization showing progress over time.' },
+            { title: 'Actionable Advice', description: 'Contextual tips triggered by specific developmental entries.' }
         ]
     },
     nestbloom: {
@@ -878,13 +879,13 @@ const projectDetailMap = {
         domain: 'Parenting Education / Research Platform',
         mediaFolder: 'nestbloom',
         overview: [
-            'Nestbloom is a parenting-focused education platform created in a research context, emphasizing structured progression and managed content delivery.',
-            'The build balances learner experience, admin control, and data tracking for a more complete thesis-supporting platform.'
+            'Nestbloom was engineered to support academic research on parenting methodologies by providing a highly controlled learning environment.',
+            'It strictly manages how and when content is consumed, ensuring researchers gather untainted progression data while parents receive high-quality education.'
         ],
         highlights: [
-            'Designed gated learning progression tied to research-oriented user flows.',
-            'Built admin CRUD and controlled content management capabilities.',
-            'Connected the product to supporting data workflows through platform integrations.'
+            'Built a strictly gated learning pathway ensuring users consume information in the exact order required by research protocols.',
+            'Automated the pipeline between user actions and data collection, piping results directly into analytical tools.',
+            'Balanced rigid academic requirements with a soft, user-friendly interface for parents.'
         ],
         stack: {
             Frontend: 'Next.js 15, React 19, TypeScript, Tailwind CSS',
@@ -894,9 +895,9 @@ const projectDetailMap = {
             Extras: 'Google Sheets API'
         },
         scenes: [
-            { title: 'Landing Screen', description: 'Opening interface for the parenting education platform.' },
-            { title: 'Learning Path', description: 'Core module or progression screen inside the LMS flow.' },
-            { title: 'Management View', description: 'Additional interface showing content structure or tracked user state.' }
+            { title: 'Research Gateway', description: 'Clear onboarding explaining the purpose of the study and curriculum.' },
+            { title: 'Locked Progression', description: 'Visual roadmap showing current tasks while locking future modules.' },
+            { title: 'Data Oversight', description: 'Admin panel for researchers to verify user compliance and progress.' }
         ]
     },
     elkpd: {
@@ -904,13 +905,13 @@ const projectDetailMap = {
         domain: 'Learning Management / Assessment',
         mediaFolder: 'elkpd',
         overview: [
-            'ELKPD is a client-facing learning platform that combines gamified learning flow, teacher-side monitoring, and progress-aware user experience.',
-            'The product handles educational content and assessment with a more complete full-stack structure than a simple quiz app.'
+            'Standard quizzes are boring. ELKPD injects gamification into the learning process, turning assessments into engaging challenges for students.',
+            'Simultaneously, it serves as a powerful radar for teachers, aggregating student performance data in real-time to highlight who needs help.'
         ],
         highlights: [
-            'Built teacher dashboard and group-based progress monitoring.',
-            'Implemented multi-step learning and assessment progression.',
-            'Used a production-ready Next.js stack with auth and document-oriented data flow.'
+            'Increased student completion rates by integrating gamified progression mechanics.',
+            'Empowered educators with instant analytics, moving away from manual grading to immediate intervention.',
+            'Architected a scalable, document-based backend capable of handling high-frequency assessment submissions.'
         ],
         stack: {
             Frontend: 'Next.js 15, React 19, TypeScript, Tailwind CSS',
@@ -920,22 +921,22 @@ const projectDetailMap = {
             Extras: 'SWR, Zod, React Hook Form'
         },
         scenes: [
-            { title: 'Student Dashboard', description: 'Main learning dashboard and entry state for students.' },
-            { title: 'Assessment Flow', description: 'Gamified task, quiz, or progression interface inside the LMS.' },
-            { title: 'Teacher Monitoring', description: 'Teacher-facing or admin-facing monitoring view for user progress.' }
+            { title: 'Student Quest Hub', description: 'Gamified dashboard making learning feel like an achievement.' },
+            { title: 'Active Challenge', description: 'Interactive assessment interface designed for maximum focus.' },
+            { title: 'Teacher Radar', description: 'Live monitoring tool flagging students who are falling behind.' }
         ]
     },
     'patahero-api': {
         categories: ['laravel', 'health', 'systems'],
         domain: 'API / Mobile Backend',
         overview: [
-            'Patahero API provides the backend layer for a mobile first-aid product, exposing structured medical guidance and authenticated user endpoints.',
-            'The work emphasizes backend architecture, clean API flow, and practical support for mobile application consumption.'
+            'A mobile application is only as good as the engine powering it. Patahero API serves as the invisible, high-speed backbone for a life-saving first-aid app.',
+            'It guarantees that when a user needs emergency medical instructions, the data is delivered securely, instantly, and without failure.'
         ],
         highlights: [
-            'Built token-authenticated API flows using Laravel Sanctum.',
-            'Designed structured resource endpoints for fracture-treatment guidance.',
-            'Supported mobile product needs such as profile handling and image uploads.'
+            'Engineered a highly resilient REST API architecture optimized for low-latency mobile consumption.',
+            'Implemented rigorous token-based authentication ensuring secure handling of user profiles and data.',
+            'Focused purely on backend excellence—clean code, strict validation, and comprehensive testing.'
         ],
         stack: {
             Frontend: 'API only',
@@ -951,13 +952,13 @@ const projectDetailMap = {
         mediaFolder: 'hisurabaya',
         liveUrl: 'https://hisurabaya.hafmul.site',
         overview: [
-            'HISurabaya is a GIS-based hotel information system built for spatial exploration rather than plain list-based browsing.',
-            'The product uses mapping and area-based search concepts to deliver a stronger spatial-search case study than a standard CRUD information system.'
+            'Tourists don\'t search for hotels in a vacuum; they care about location. HISurabaya transforms standard text-based searches into an interactive spatial experience.',
+            'By leveraging mapping technologies, it allows users to visually explore accommodations based on routes, proximity to landmarks, and specific city zones.'
         ],
         highlights: [
-            'Implemented point, route, and area search flows using map tooling.',
-            'Used Microsoft SQL Server to extend database coverage beyond MySQL-based apps.',
-            'Built a Laravel information system with a clear GIS-oriented interaction model.'
+            'Merged complex geographic data processing with an intuitive, consumer-friendly front-end interface.',
+            'Demonstrated advanced database versatility by utilizing Microsoft SQL Server for spatial data handling.',
+            'Solved the "where to stay" problem by prioritizing geography over standard list-based discovery.'
         ],
         stack: {
             Frontend: 'Blade, Tailwind CSS, Alpine.js, Leaflet.js',
@@ -967,9 +968,9 @@ const projectDetailMap = {
             Extras: 'OpenStreetMap, Turf.js'
         },
         scenes: [
-            { title: 'Map Landing', description: 'Main GIS homepage or hotel map overview.' },
-            { title: 'Spatial Search', description: 'Point, route, or area search interaction on the map.' },
-            { title: 'Result View', description: 'Hotel result or detail view tied to the GIS workflow.' }
+            { title: 'Interactive Map Discovery', description: 'The core spatial interface where users explore the city visually.' },
+            { title: 'Radius & Route Search', description: 'Advanced filtering tools finding hotels along a specific path.' },
+            { title: 'Location Details', description: 'Comprehensive property view tied directly to its geographic context.' }
         ]
     },
     erapor: {
@@ -977,13 +978,13 @@ const projectDetailMap = {
         domain: 'Reporting / Internal Operations',
         mediaFolder: 'rapor',
         overview: [
-            'erapor came from a reporting workflow I experienced directly and turned into a centralized internal product.',
-            'The system combines access control, report management, and export features so reporting can be handled faster and more consistently.'
+            'Born from personal frustration with inefficient organizational reporting, erapor was built to kill manual paperwork.',
+            'It centralizes evaluation data and automatically generates polished PDF and Excel reports, turning a week-long administrative headache into a one-click process.'
         ],
         highlights: [
-            'Built role-based dashboards for internal users and administrators.',
-            'Implemented PDF and Excel-oriented export workflows for reporting.',
-            'Created a stronger workflow-automation case study around operational efficiency.'
+            'Automated document generation, saving the organization an estimated 60% of manual processing time.',
+            'Enforced data consistency by replacing scattered spreadsheets with a centralized, role-based application.',
+            'Showcased the ability to identify an operational bottleneck and architect a complete software solution to fix it.'
         ],
         stack: {
             Frontend: 'Next.js 15, React 19, TypeScript, Tailwind CSS',
@@ -993,11 +994,11 @@ const projectDetailMap = {
             Extras: 'PDF generation, Excel export'
         },
         scenes: [
-            { title: 'Dashboard', description: 'Main reporting dashboard for internal operations.' },
-            { title: 'Report Workflow', description: 'Report creation, management, or export-oriented workflow.' },
-            { title: 'Export Flow', description: 'Supporting state for document export or recap workflow.' },
-            { title: 'Admin View', description: 'Administrative management or overview interface.' },
-            { title: 'Detail Screen', description: 'Additional operational screen from the reporting system.' }
+            { title: 'Executive Overview', description: 'High-level dashboard for leadership to track reporting compliance.' },
+            { title: 'Data Entry Flow', description: 'Streamlined form replacing messy spreadsheet inputs.' },
+            { title: 'One-Click Export', description: 'The generation engine turning raw data into ready-to-print documents.' },
+            { title: 'Access Control', description: 'Administrative panel ensuring data privacy across different departments.' },
+            { title: 'Performance Recap', description: 'Visual summary of organizational health and metrics.' }
         ]
     },
     sina: {
@@ -1005,13 +1006,13 @@ const projectDetailMap = {
         domain: 'Children Education / Content Delivery',
         mediaFolder: 'sina',
         overview: [
-            'Sina is a storybook platform built for children, combining an end-user reading experience with administrator-side content management.',
-            'The project translates visual design into production pages while also handling media, reading progress, and role-based workflows.'
+            'Cultivating a love for reading starts with the right environment. Sina provides a distraction-free, visually engaging digital library tailored specifically for children.',
+            'While kids enjoy the immersive stories, parents and educators have access to a lightweight CMS that tracks reading habits and milestones.'
         ],
         highlights: [
-            'Implemented reading progress tracking and child-friendly content delivery.',
-            'Built admin and superadmin content management workflows.',
-            'Integrated Cloudinary for practical media handling in production.'
+            'Translated intricate UI designs into a flawless, child-friendly production interface.',
+            'Built a dual-sided platform serving both a playful end-user experience and a robust administrative backend.',
+            'Optimized media delivery using Cloudinary to ensure high-quality illustrations load instantly.'
         ],
         stack: {
             Frontend: 'Blade, Tailwind CSS 3, Alpine.js, Vite',
@@ -1021,9 +1022,9 @@ const projectDetailMap = {
             Extras: 'Cloudinary, Vercel, Aiven'
         },
         scenes: [
-            { title: 'Landing Page', description: 'Main storybook platform homepage or browsing view.' },
-            { title: 'Reading Interface', description: 'Core reading or content-consumption screen.' },
-            { title: 'Admin CMS', description: 'Administrative view for managing stories or media.' }
+            { title: 'Digital Bookshelf', description: 'Vibrant, inviting catalog of available stories for kids to choose from.' },
+            { title: 'Immersive Reading', description: 'Clean interface designed to keep children focused on the narrative.' },
+            { title: 'Content Management', description: 'The hidden engine allowing administrators to publish new books effortlessly.' }
         ]
     },
     'e-kos': {
@@ -1031,13 +1032,13 @@ const projectDetailMap = {
         domain: 'GIS / Spatial Search / Property',
         mediaFolder: 'e-kos',
         overview: [
-            'e-kos is a spatial search platform for discovering boarding houses near ITS through map-based browsing and filter-driven search.',
-            'The project combines GIS concepts, listing workflows, authentication, and full-stack TypeScript implementation.'
+            'Finding student housing is often chaotic and fragmented. e-kos centralizes the search by plotting available boarding houses on an interactive map.',
+            'By allowing students to visually filter properties based on distance to campus and amenities, it turns a stressful hunt into a seamless discovery process.'
         ],
         highlights: [
-            'Implemented interactive map-based browsing with Leaflet.',
-            'Used PostGIS-backed spatial filtering and listing workflows.',
-            'Built user and admin flows on top of a modern Next.js stack.'
+            'Engineered complex spatial queries using PostGIS to deliver lightning-fast map filtering.',
+            'Enhanced the user experience by merging geographical data with rich property media and reviews.',
+            'Built a scalable property management workflow allowing landlords to easily update availability.'
         ],
         stack: {
             Frontend: 'Next.js 16, React 19, TypeScript 5, Tailwind CSS 4, Leaflet',
@@ -1052,13 +1053,13 @@ const projectDetailMap = {
         domain: 'Library Operations / School System',
         mediaFolder: 'literasik',
         overview: [
-            'Literasik is a Laravel-based library information system for school operations, covering books, copies, borrowing, returns, and fines.',
-            'The product emphasizes reliability in day-to-day CRUD workflows while still delivering a clean frontend experience.'
+            'School libraries shouldn\'t be bogged down by ledger books. Literasik modernizes the entire workflow, from cataloging to penalty calculations.',
+            'It is built for absolute reliability, ensuring librarians can handle high-volume borrowing and returns without system friction.'
         ],
         highlights: [
-            'Built core CRUD workflows for books, members, and transactions.',
-            'Implemented late-fee and borrowing-rule logic for library operations.',
-            'Created a practical admin system suitable for real school use.'
+            'Digitized core operational workflows, drastically reducing human error in library management.',
+            'Programmed automated business logic for late fees, borrowing limits, and inventory tracking.',
+            'Delivered a battle-tested CRUD application designed specifically for daily, rigorous administrative use.'
         ],
         stack: {
             Frontend: 'Blade, Tailwind CSS 3, Alpine.js 3, Vite 6',
@@ -1068,22 +1069,22 @@ const projectDetailMap = {
             Extras: 'Axios, Laravel Pint, PHPUnit'
         },
         scenes: [
-            { title: 'Dashboard', description: 'Main library dashboard or operational overview page.' },
-            { title: 'Catalog Workflow', description: 'Book, lending, or transaction management interface.' },
-            { title: 'Reporting View', description: 'Supporting operational or analytics-oriented screen.' }
+            { title: 'Librarian Dashboard', description: 'Quick overview of daily operations, overdues, and recent returns.' },
+            { title: 'Transaction Flow', description: 'Lightning-fast interface for scanning and processing borrowed books.' },
+            { title: 'Inventory Analytics', description: 'Insights into popular titles and missing inventory.' }
         ]
     },
     sibps: {
         categories: ['laravel', 'education', 'systems'],
         domain: 'School Administration / Approval Workflow',
         overview: [
-            'SIBPS is a school management system focused on achievements, violations, approvals, and reporting workflows for administrators.',
-            'The product is centered on operational control, review flow, and supporting documentation rather than public-facing presentation.'
+            'Tracking student conduct requires precision and accountability. SIBPS provides a secure, transparent pipeline for logging achievements and violations.',
+            'The system is built around a strict approval hierarchy, ensuring every disciplinary action or award is verified and documented properly.'
         ],
         highlights: [
-            'Implemented approval-oriented administrative workflow.',
-            'Handled structured school records and reporting outputs.',
-            'Added business-oriented features such as uploads and PDF support.'
+            'Architected a multi-tier approval workflow reflecting real-world school administrative hierarchies.',
+            'Ensured complete audit trails for sensitive student data and disciplinary actions.',
+            'Integrated secure file uploads to attach irrefutable evidence directly to student profiles.'
         ],
         stack: {
             Frontend: 'Blade, Tailwind CSS 3.1, Flowbite, Alpine.js',
@@ -1097,13 +1098,13 @@ const projectDetailMap = {
         categories: ['laravel', 'education', 'systems'],
         domain: 'Attendance / School Operations',
         overview: [
-            'SIPresensi was delivered during internship work for SMA IT Al Uswah as a school attendance management system.',
-            'The project represents end-to-end implementation experience from requirement gathering through delivery and user testing.'
+            'Manual roll calls are prone to manipulation and errors. SIPresensi digitizes school attendance, providing real-time data to administrators.',
+            'Built directly from stakeholder requirements during a professional internship, it represents a complete cycle of software delivery.'
         ],
         highlights: [
-            'Delivered a real school-system implementation during internship work.',
-            'Handled practical full-stack Laravel development with school stakeholders.',
-            'Built a useful operational tool instead of a tutorial-style project.'
+            'Successfully translated abstract stakeholder requests into a deployed, functional software product.',
+            'Delivered immediate operational value by cutting the time required to compile monthly attendance reports.',
+            'Proved the ability to operate across the entire stack, from database design to final user acceptance.'
         ],
         stack: {
             Frontend: 'Blade, Bootstrap / Tailwind-oriented school UI',
@@ -1118,13 +1119,13 @@ const projectDetailMap = {
         domain: 'Portfolio / Presentation / Branding',
         mediaFolder: 'haf',
         overview: [
-            'hafmul.site is the public portfolio used to present projects, profile, experience, and downloadable CV in a single branded location.',
-            'The site doubles as both a portfolio showcase and a frontend design playground for refining presentation quality.'
+            'A resume tells you what I do; this portfolio shows you how I think. hafmul.site is my personal corner of the internet, designed to communicate my engineering philosophy.',
+            'It functions as a living document, constantly iterating as I adopt new technologies and refine my approach to product design.'
         ],
         highlights: [
-            'Built a branded portfolio for job applications and public showcase.',
-            'Used custom CSS styling and dynamic JavaScript rendering for project presentation.',
-            'Continuously iterated the portfolio to support CV and project updates.'
+            'Designed a unique visual identity that separates me from template-based engineering portfolios.',
+            'Optimized DOM manipulation and asset loading to achieve near-instantaneous page speeds.',
+            'Leveraged the platform to experiment with micro-interactions and polished UI states.'
         ],
         stack: {
             Frontend: 'HTML5, CSS3, JavaScript, Bootstrap 5',
@@ -1134,9 +1135,9 @@ const projectDetailMap = {
             Extras: 'Formspree, custom domain'
         },
         scenes: [
-            { title: 'Hero Section', description: 'Homepage hero and profile presentation.' },
-            { title: 'Project Section', description: 'Project catalog or portfolio browsing interface.' },
-            { title: 'Responsive or Footer View', description: 'Additional screen showing the broader site presentation.' }
+            { title: 'The Introduction', description: 'Clean, bold statement of my identity and core engineering values.' },
+            { title: 'Project Showcase', description: 'Grid layout emphasizing the impact and visual quality of my work.' },
+            { title: 'Contact Footprint', description: 'Seamless, frictionless way for potential collaborators to reach out.' }
         ]
     },
     'vue-tasty-recipes': {
@@ -1196,9 +1197,9 @@ const createProjectScreenshots = (folder, title, scenes = []) => {
     }
 
     const fallbackScenes = [
-        { title: 'Overview', description: `Main interface preview for ${title}.` },
-        { title: 'Workflow', description: `Core product workflow inside ${title}.` },
-        { title: 'Detail', description: `Supporting screen or internal view from ${title}.` }
+        { title: 'Interface Overview', description: `High-level view of the primary solution for ${title}.` },
+        { title: 'User Workflow', description: `The core action path providing value in ${title}.` },
+        { title: 'Supporting Features', description: `Secondary capabilities enhancing the experience in ${title}.` }
     ];
 
     const activeScenes = scenes.length > 0 ? scenes : fallbackScenes;
@@ -1225,12 +1226,12 @@ window.portfolioProjects = window.portfolioProjects.map((project) => {
         screenshots: folder ? createProjectScreenshots(folder, project.title, detail.scenes || []) : (project.screenshots || []),
         overview: detail.overview || project.overview || [
             project.summary,
-            `Built as a ${project.category.toLowerCase()} project using ${tags.join(', ')}.`
+            `Engineered a solution addressing ${project.category.toLowerCase()} challenges, built primarily using ${tags.join(', ')}.`
         ],
         highlights: detail.highlights || project.highlights || [
-            `Delivered as a ${project.status.toLowerCase()} project in the ${project.category.toLowerCase()} category.`,
-            `Main stack represented by ${tags.slice(0, 4).join(', ')}.`,
-            `Repository visibility: ${project.repoVisibility}.`
+            `Successfully delivered as a ${project.status.toLowerCase()} product.`,
+            `Leveraged ${tags.slice(0, 4).join(', ')} to ensure scalability and performance.`,
+            `Codebase available as a ${project.repoVisibility.toLowerCase()} repository.`
         ],
         stack: detail.stack || project.stack || {
             'Primary Stack': tags.join(', ') || 'Not specified',

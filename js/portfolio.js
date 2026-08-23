@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function(){
   const paramsRaw=new URLSearchParams(location.search);
   const isProperindo=paramsRaw.has('properindo') || paramsRaw.get('filter')==='properindo' || paramsRaw.get('view')==='properindo';
   if(isProperindo){
-    const allow=['erapor','soulmom','sidedikk','literasik'];
+    const allow=['real-keke','hisurabaya','erapor','soulmom','sidedikk','literasik'];
     projects=projects.filter(p=>allow.includes(p.slug));
   }
   if(!grid||!bar) return;
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   function renderBar(){
-    bar.innerHTML=filters.map(f=>`<button class="project-filter-btn${f.id===active?' active':''}" data-filter="${f.id}" type="button">${f.label}</button>`).join('');
+    bar.innerHTML=filters.map((f, idx)=>{ const btn=`<button class="project-filter-btn${f.id===active?' active':''}" data-filter="${f.id}" type="button">${f.label}</button>`; const div= idx===1 ? `<span class="filter-divider" aria-hidden="true"></span>` : ``; return btn+div; }).join('');
   }
 
   function renderGrid(){
@@ -121,8 +121,14 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 
   renderBar(); renderGrid();
-  // mobile nav toggle reuse
-  const mobileBtn=document.querySelector('.mobile-menu-btn');
-  const navMenu=document.querySelector('.nav-menu');
-  mobileBtn&&mobileBtn.addEventListener('click',()=>{navMenu&&navMenu.classList.toggle('nav-menu-open');mobileBtn.classList.toggle('active')});
+
+  // shopee mobile: tap card to go to detail (since links hidden)
+  document.addEventListener('click', (e)=>{
+    if(window.innerWidth>767) return;
+    const card=e.target.closest('.project-card');
+    if(!card) return;
+    if(e.target.closest('a, button')) return;
+    const slug = card.querySelector('[href*="porto-show.html?project="]')?.getAttribute('href')?.match(/project=([^&]+)/)?.[1];
+    if(slug) location.href=`porto-show.html?project=${slug}`;
+  });
 });

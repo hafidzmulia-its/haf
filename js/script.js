@@ -57,11 +57,7 @@ function initializeNavigation() {
         lastScrollY = currentScrollY;
     });
     
-    // Mobile menu toggle
-    mobileMenuBtn?.addEventListener('click', () => {
-        navMenu?.classList.toggle('nav-menu-open');
-        mobileMenuBtn?.classList.toggle('active');
-    });
+    // Mobile menu toggle handled by js/layout.js component (avoid double-toggle)
     
     // Navigation link clicks
     navLinks.forEach(link => {
@@ -519,9 +515,11 @@ function renderFeaturedProjects() {
     };
 
     const renderFilterButtons = () => {
-        filterBar.innerHTML = filters.map((filter) => {
+        filterBar.innerHTML = filters.map((filter, idx) => {
             const isActive = filter.id === activeFilter;
-            return `<button class="project-filter-btn${isActive ? ' active' : ''}" data-project-filter="${filter.id}" type="button">${filter.label}</button>`;
+            const btn = `<button class="project-filter-btn${isActive ? ' active' : ''}" data-project-filter="${filter.id}" type="button">${filter.label}</button>`;
+            const divider = idx === 1 ? `<span class="filter-divider" aria-hidden="true"></span>` : ``;
+            return btn + divider;
         }).join('');
     };
 
@@ -614,7 +612,17 @@ function renderFeaturedProjects() {
         activeFilter = button.getAttribute('data-project-filter') || 'featured';
         renderFilterButtons();
         renderProjects();
-    });
+    
+  // shopee mobile: tap card to go to detail (since links hidden)
+  document.addEventListener('click', (e)=>{
+    if(window.innerWidth>767) return;
+    const card=e.target.closest('.project-card');
+    if(!card) return;
+    if(e.target.closest('a, button')) return;
+    const slug = card.querySelector('[href*="porto-show.html?project="]')?.getAttribute('href')?.match(/project=([^&]+)/)?.[1];
+    if(slug) location.href=`porto-show.html?project=${slug}`;
+  });
+});
 
     renderFilterButtons();
     renderProjects();
