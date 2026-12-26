@@ -1,7 +1,7 @@
 
 # 🌟 Hafidz Mulia - Portfolio Website
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success?style=for-the-badge)](https://hafmul.site)
+[![Live Demo](https://img.shields.io/badge/demo-live-success?style=for-the-badge)](https://hafmul.id)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 > A sleek, responsive portfolio website showcasing my journey as a Web Developer, Programming Teacher, and Lab Coordinator at ITS. Built with modern web technologies and achieving 20% increase in portfolio traffic.
@@ -184,7 +184,7 @@ git push origin main
 ## 📞 Contact
 
 **Hafidz Mulia**
-- 🌐 Website: [hafidzmulia.com](https://hafmul.site)
+- 🌐 Website: [hafmul.id](https://hafmul.id)
 - 💼 LinkedIn: [linkedin.com/in/hafidz-mulia](https://www.linkedin.com/in/hafidz-mulia/)
 - 🐙 GitHub: [github.com/hafidzmulia-its](https://github.com/hafidzmulia-its)
 - 📧 Email: hafidzmuliia@gmail.com

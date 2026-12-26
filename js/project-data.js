@@ -260,7 +260,7 @@ window.portfolioProjects = [
         role: 'Fullstack Developer',
         status: 'Live',
         repoVisibility: 'Public',
-        liveUrl: 'https://hisurabaya.hafmul.site',
+        liveUrl: 'https://hisurabaya.hafmul.id',
         repoUrl: 'https://github.com/hafidzmulia-its/hisurabaya',
         coverImage: '',
         coverLabel: 'HISurabaya',
@@ -295,7 +295,7 @@ window.portfolioProjects = [
         role: 'Fullstack Developer',
         status: 'Live',
         repoVisibility: 'Public',
-        liveUrl: 'https://sina.hafmul.site',
+        liveUrl: 'https://sina.hafmul.id',
         repoUrl: 'https://github.com/hafidzmulia-its/sina',
         coverImage: 'img/sina.jpeg',
         coverLabel: 'Sina',
@@ -329,7 +329,7 @@ window.portfolioProjects = [
         role: 'Fullstack Developer',
         status: 'Live',
         repoVisibility: 'Public',
-        liveUrl: 'https://literasik.hafmul.site',
+        liveUrl: 'https://literasik.hafmul.id',
         repoUrl: 'https://github.com/hafidzmulia-its/SIPerpustakaan',
         coverImage: 'img/literasik.png',
         coverLabel: 'Literasik',
@@ -372,7 +372,7 @@ window.portfolioProjects = [
     },
     {
         slug: 'haf',
-        title: 'hafmul.site',
+        title: 'hafmul.id',
         period: '2025 - 2026',
         sortKey: 20250430,
         category: 'Portfolio / Personal Brand',
@@ -380,10 +380,10 @@ window.portfolioProjects = [
         role: 'Designer & Frontend Developer',
         status: 'Live',
         repoVisibility: 'Public',
-        liveUrl: 'https://hafmul.site',
+        liveUrl: 'https://hafmul.id',
         repoUrl: 'https://github.com/hafidzmulia-its/haf',
         coverImage: '',
-        coverLabel: 'hafmul.site',
+        coverLabel: 'hafmul.id',
         tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
         summary: 'A digital playground and personal portfolio designed to present meaningful product stories and engineering capabilities.'
     },
@@ -950,7 +950,7 @@ const projectDetailMap = {
         categories: ['featured', 'laravel', 'gis', 'systems'],
         domain: 'GIS / Spatial Search / Tourism',
         mediaFolder: 'hisurabaya',
-        liveUrl: 'https://hisurabaya.hafmul.site',
+        liveUrl: 'https://hisurabaya.hafmul.id',
         overview: [
             'Tourists don\'t search for hotels in a vacuum; they care about location. HISurabaya transforms standard text-based searches into an interactive spatial experience.',
             'By leveraging mapping technologies, it allows users to visually explore accommodations based on routes, proximity to landmarks, and specific city zones.'
@@ -1119,7 +1119,7 @@ const projectDetailMap = {
         domain: 'Portfolio / Presentation / Branding',
         mediaFolder: 'haf',
         overview: [
-            'A resume tells you what I do; this portfolio shows you how I think. hafmul.site is my personal corner of the internet, designed to communicate my engineering philosophy.',
+            'A resume tells you what I do; this portfolio shows you how I think. hafmul.id is my personal corner of the internet, designed to communicate my engineering philosophy.',
             'It functions as a living document, constantly iterating as I adopt new technologies and refine my approach to product design.'
         ],
         highlights: [
