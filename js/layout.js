@@ -41,7 +41,7 @@ const siteFooterHTML = `
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-copyright">Serving people through software, systems thinking, and practical teaching.<br>&copy; 2026 Hafidz Mulia. All rights reserved.</p>
+      <p class="footer-copyright">Serving people through software, systems thinking, and practical teaching.<br>&copy; ${new Date().getFullYear()} Hafidz Mulia. All rights reserved.</p>
       
     </div>
   </div>
